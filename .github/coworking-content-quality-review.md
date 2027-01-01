@@ -4,7 +4,7 @@ This isolated review branch is based on the January 2027 Coworking audit. It doe
 
 - 213 city guides: remove LocalBusiness mainEntity and unsupported venue name/address/price/amenity assertions; 108 templated WeWork names removed from venue schema. Do not infer nonexistence from lack of evidence.
 - Matcha Maya is an AI persona; all 213 guides disclose that no workplace was visited or tested by the persona. Author and publisher marked as publishing Organization, not Person.
-- Two pilot city source packs: Bangkok (The Hive Thonglor and WeWork T-One Building) and Algiers (Regus Hydra Paradou 2 and Regus 25 Rabah Bourbia). These are dated operator listings only, not independently tested workspaces, rankings, booking confirmations or availability guarantees. Sources checked January 1, 2027, São Paulo date. 
+- Two pilot city source packs: Bangkok (The Hive Thonglor and WeWork T-One Building) and Algiers (Regus Hydra Paradou 2 and Regus 25 Rabah Bourbia). These are dated operator listings only, not independently tested workspaces, rankings, booking confirmations or availability guarantees. Sources checked January 1, 2027, São Paulo date.
   - https://thehive.com/thailand/
   - https://www.wework.com/buildings/t-one-building--bangkok
   - https://www.regus.com/en/dz/10575
