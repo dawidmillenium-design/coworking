@@ -1,0 +1,29 @@
+{
+  "slug": "new-york-city",
+  "city": "New York City",
+  "venues": [
+    {
+      "name": "135 Madison Ave",
+      "operator": "WeWork",
+      "address": "135 Madison Ave New York, NY 10016",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/135-madison-ave--new-york-city--NY",
+      "evidence": "The operator describes six floors of workspace with open lounges, a wellness room and meeting rooms, and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$39/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "199 Water St",
+      "operator": "WeWork",
+      "address": "199 Water Street New York, NY 10038",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/199-water-st--new-york-city--NY",
+      "evidence": "The operator describes flexible workspace across three penthouse-level floors at One Seaport Plaza and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$49/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

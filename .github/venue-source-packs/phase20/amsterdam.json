@@ -1,0 +1,29 @@
+{
+  "slug": "amsterdam",
+  "city": "Amsterdam",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Weesperstraat 61-105",
+      "operator": "WeWork",
+      "address": "Weesperstraat 61-105, Amsterdam 1018VN, Netherlands",
+      "services": "Day-pass coworking, monthly coworking membership, private offices, meeting rooms",
+      "source_url": "https://www.wework.com/buildings/weesperstraat-61-105--amsterdam",
+      "evidence": "The location page identifies Metropool at the Weesperstraat address and publishes day-pass booking for coworking.",
+      "price_status": "Advertised day pass from €35/day plus applicable taxes; actual quote unverified.",
+      "access_status": "Online desk booking advertised; walk-in entry and capacity unverified."
+    },
+    {
+      "name": "Stadhouderskade 5-6",
+      "operator": "WeWork",
+      "address": "Stadhouderskade 5, Amsterdam 1054 ES, Netherlands",
+      "services": "Day-pass coworking, monthly coworking membership, private offices, meeting rooms",
+      "source_url": "https://www.wework.com/buildings/stadhouderskade-5-6--amsterdam",
+      "evidence": "The location page names the venue Stadhouderskade 5-6 but lists street address Stadhouderskade 5; the operator describes a converted 1920s building and directly lists daily coworking.",
+      "price_status": "Advertised day pass from €35/day plus applicable taxes; actual quote unverified.",
+      "access_status": "Online desk booking advertised; walk-in entry and capacity unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

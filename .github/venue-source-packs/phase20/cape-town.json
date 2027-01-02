@@ -1,0 +1,29 @@
+{
+  "slug": "cape-town",
+  "city": "Cape Town",
+  "checked_date": "2027-01-02",
+  "unknowns": "Location-specific pay-as-you-go day-pass rates, walk-in policy, access hours and desk availability not verified.",
+  "venues": [
+    {
+      "name": "Workshop17 Kloof Street",
+      "operator": "Workshop17",
+      "address": "32 Kloof Street, Gardens, Cape Town, 8000",
+      "services": "Coworking memberships; hot desking; dedicated seats; meeting and event space",
+      "source_url": "https://www.workshop17.co.za/cpt-gardens-kloof",
+      "evidence": "The official location page identifies its coworking precinct and address; membership options include part-time access, all-day hot desking and dedicated seating.",
+      "price_status": "Location-specific day-pass price not confirmed; listed subscriptions are not day-pass tariffs",
+      "access_status": "Membership hot-desking listed; specific day-pass eligibility, day-pass hours and actual availability not confirmed"
+    },
+    {
+      "name": "Workshop17 Watershed",
+      "operator": "Workshop17",
+      "address": "Watershed, 17 Dock Road, V&A Waterfront, Cape Town, 8002",
+      "services": "Coworking memberships; hot desking; dedicated seats; meeting and event space",
+      "source_url": "https://www.workshop17.co.za/va-waterfront",
+      "evidence": "Operator page identifies Watershed within the V&A Waterfront and lists part-time memberships, all-day hot desking and dedicated seats.",
+      "price_status": "Location-specific day-pass price not confirmed; listed subscriptions are not day-pass tariffs",
+      "access_status": "Membership hot-desking listed; specific day-pass eligibility, day-pass hours and actual availability not confirmed"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

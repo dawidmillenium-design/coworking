@@ -1,0 +1,29 @@
+{
+  "slug": "los-angeles",
+  "city": "Los Angeles",
+  "venues": [
+    {
+      "name": "1150 S Olive St",
+      "operator": "WeWork",
+      "address": "1150 South Olive Street Los Angeles, CA 90015",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/1150-s-olive-st--los-angeles--CA",
+      "evidence": "The operator describes shared lounges, private offices and meeting rooms in South Park and lists a day pass for coworking with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$39/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Constellation Place",
+      "operator": "WeWork",
+      "address": "10250 Constellation Blvd #2300 Los Angeles, CA 90067",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/constellation-place--los-angeles--CA",
+      "evidence": "The operator describes two work floors with lounges, private offices and meeting rooms at Constellation Place in Century City and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$39/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

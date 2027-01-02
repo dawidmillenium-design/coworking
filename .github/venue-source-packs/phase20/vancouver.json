@@ -1,0 +1,29 @@
+{
+  "slug": "vancouver",
+  "city": "Vancouver",
+  "venues": [
+    {
+      "name": "2015 Main St",
+      "operator": "WeWork",
+      "address": "2015 Main Street Vancouver, BC V5T 3C2",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/2015-main-st--vancouver",
+      "evidence": "The operator describes two floors of workspace with shared lounges and meeting rooms and lists a day pass for coworking with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at C$54/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "333 Seymour St",
+      "operator": "WeWork",
+      "address": "333 Seymour Vancouver, BC V6B 5A6",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/333-seymour-st--vancouver",
+      "evidence": "The operator describes seven floors of workspace in Downtown Vancouver and lists a day pass for coworking with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at C$54/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

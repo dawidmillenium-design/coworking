@@ -1,0 +1,29 @@
+{
+  "slug": "osaka",
+  "city": "Osaka",
+  "venues": [
+    {
+      "name": "THE COLLECTIVE Grand Green Osaka",
+      "operator": "JustCo (THE COLLECTIVE)",
+      "address": "Park Tower 9th fl, 5-54, Ofuka-cho, Kita-ku, Osaka-shi, Osaka, Japan",
+      "services": "Coworking, flexible seating, private offices",
+      "source_url": "https://www.justcoglobal.com/en-jp/centre/the-collective-grand-green-osaka/",
+      "evidence": "The operator describes Grand Green Osaka's ninth-floor workspace, supplies the exact Park Tower address, and specifies coworking in the centre's workspace options.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Coworking listed; visitor day-pass terms not verified."
+    },
+    {
+      "name": "The DECK",
+      "operator": "The DECK",
+      "address": "1F, 2-1-1 Minamihonmachi, Chuo Ward, Osaka 541-0054, Japan",
+      "services": "Drop-in/hot desk, shared coworking, monthly memberships",
+      "source_url": "https://en.thedeck.jp/coworking-space",
+      "evidence": "The workspace page explicitly lists drop-in/hot desk and describes the first-floor shared coworking area. Its operator access page (https://en.thedeck.jp/access) and Japanese access page (https://thedeck.jp/accessmap) confirm the location.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Drop-in service listed; check opening hours and capacity before visiting."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time seat availability, final price, visitor conditions, measured internet performance, quietness and accessibility are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

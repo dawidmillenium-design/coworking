@@ -1,0 +1,29 @@
+{
+  "slug": "toronto",
+  "city": "Toronto",
+  "venues": [
+    {
+      "name": "100 University Ave",
+      "operator": "WeWork",
+      "address": "100 University Avenue Toronto, ON M5J 1V6",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/100-university-ave--toronto",
+      "evidence": "The operator describes workspace on the fifth and sixth floors, including shared collaboration areas, and lists a day pass for coworking with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at C$54/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "1050 King St W",
+      "operator": "WeWork",
+      "address": "1050 King St W Toronto, Ontario M6K 0A5",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/1050-king-st-w--toronto",
+      "evidence": "The operator describes three floors of workspace with event and wellness rooms and lists a day pass for coworking with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at C$54/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "santiago",
+  "city": "Santiago, Chile",
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time desk availability, day-pass access hours, holiday schedules, taxes and final payable totals are not verified.",
+  "venues": [
+    {
+      "name": "Apoquindo 5950",
+      "operator": "WeWork",
+      "address": "Avenida Apoquindo 5950 Las Condes Santiago de Chile, Región Metropolitana 7550000",
+      "services": "Coworking day pass; coworking membership; dedicated desk; private office; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/apoquindo-5950--santiago-de-chile",
+      "evidence": "Operator's exact building page identifies the Las Condes address and offers pay-as-you-go coworking reservations starting at CLP36,000 per day plus applicable taxes.",
+      "price_status": "Operator-advertised starting price CLP36,000/day plus applicable taxes; subject to availability",
+      "access_status": "Online desk booking offered; actual pass hours and eligibility not verified"
+    },
+    {
+      "name": "Cowork Parque Almagro",
+      "operator": "Cowork Parque Almagro",
+      "address": "San Diego 630, Oficina 54, Santiago, Chile, Región metropolitana",
+      "services": "Flexible equipped desk by hour, day or week; meeting rooms; private offices",
+      "source_url": "https://www.coworkparquealmagro.cl/cowork-flexible",
+      "evidence": "Operator's flexible coworking service page gives its San Diego address, an online booking route, and the daily workspace price of 0.37 UF per person excluding IVA.",
+      "price_status": "Operator lists 0.37 UF + IVA per person/day; UF is Chile's indexed unit, so final CLP amount varies",
+      "access_status": "Hourly, daily and weekly reservation options listed; access hours and actual availability not verified"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

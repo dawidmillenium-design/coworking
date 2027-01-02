@@ -1,0 +1,29 @@
+{
+  "slug": "vienna",
+  "city": "Vienna",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "andys Naschmarkt",
+      "operator": "andys.cc",
+      "address": "Gumpendorfer Straße 19, 1060 Wien, Austria",
+      "services": "Daily pass packages, flexible open coworking, fixed desks, private offices",
+      "source_url": "https://andys.cc/en/locations/1060-gumpendorferstrasse",
+      "evidence": "The location page identifies the Naschmarkt workspace and lists fixed desks, open workspace membership and daily passes valid across andys locations; operator location listings corroborate the street address.",
+      "price_status": "Advertised rate from €27.30/day for a 20-day pass, exclusive of VAT; single-day quote unverified.",
+      "access_status": "Operator advertises app-based access and daily passes; walk-in entry and actual availability unverified."
+    },
+    {
+      "name": "andys Belvedere",
+      "operator": "andys.cc",
+      "address": "Wohllebengasse 12-14, 1040 Wien, Austria",
+      "services": "Daily pass packages, flexible coworking, fixed desks, private offices, meeting rooms",
+      "source_url": "https://andys.cc/en/locations/1040-wohllebengasse",
+      "evidence": "The operator describes two coworking floors with fixed desks and flexible work areas, lists pass packages, and identifies the street address in its location directory.",
+      "price_status": "Advertised rate from €27.30/day for a 20-day pass, exclusive of VAT; single-day quote unverified.",
+      "access_status": "Operator advertises app-based access and daily passes; walk-in entry and actual availability unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

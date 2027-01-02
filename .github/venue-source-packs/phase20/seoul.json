@@ -1,0 +1,29 @@
+{
+  "slug": "seoul",
+  "city": "Seoul",
+  "venues": [
+    {
+      "name": "JustCo Concordian",
+      "operator": "JustCo",
+      "address": "2–5F, Concordian Building, 76 Saemunan-ro, Jongno-gu, Seoul, South Korea",
+      "services": "Monthly hot desk, daily hot desk, office space",
+      "source_url": "https://www.justcoglobal.com/en-kr/centre/justco-concordian/",
+      "evidence": "The location page supplies the building, floors and street address and lists both monthly and daily hot desk products.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Daily hot desk product listed; confirm availability and entry conditions."
+    },
+    {
+      "name": "JustCo Seoul Finance Center",
+      "operator": "JustCo",
+      "address": "3 & 8F, Seoul Finance Center, 136 Sejong-daero, Jung-gu, Seoul, South Korea",
+      "services": "Monthly hot desk, daily hot desk, office space",
+      "source_url": "https://www.justcoglobal.com/en-kr/centre/justco-seoul-finance-center/",
+      "evidence": "The operator identifies floors three and eight of the Seoul Finance Center and offers monthly and daily hot desk options.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Daily hot desk product listed; confirm availability and entry conditions."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time seat availability, final price, visitor conditions, measured internet performance, quietness and accessibility are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

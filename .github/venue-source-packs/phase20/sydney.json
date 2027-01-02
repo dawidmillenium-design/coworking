@@ -1,0 +1,29 @@
+{
+  "slug": "sydney",
+  "city": "Sydney",
+  "checked_date": "2027-01-02",
+  "unknowns": "Actual desk availability, holiday schedules, day-pass access hours and final taxes or fees are not verified.",
+  "venues": [
+    {
+      "name": "333 George St",
+      "operator": "WeWork",
+      "address": "333 George Street Level 13 Sydney, NSW 2000",
+      "services": "Coworking day pass; coworking membership; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/333-george-st--sydney--NSW",
+      "evidence": "The location page states the Level 13 address and lists pay-as-you-go day workspace bookings starting at A$70 per day plus applicable taxes.",
+      "price_status": "Operator-advertised starting price A$70/day plus applicable taxes; final price may vary",
+      "access_status": "Online desk booking offered; actual availability, entry conditions and day-pass access hours not verified"
+    },
+    {
+      "name": "383 George St",
+      "operator": "WeWork",
+      "address": "383 George Street Sydney, NSW 2000",
+      "services": "Coworking day pass; coworking membership; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/383-george-st--sydney--NSW",
+      "evidence": "Location page lists shared workspace on George Street with daily pay-as-you-go coworking and dedicated desks; day pass advertised from A$70.",
+      "price_status": "Operator-advertised starting price A$70/day plus applicable taxes; final price may vary",
+      "access_status": "Online desk booking offered; actual availability, entry conditions and day-pass access hours not verified"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
