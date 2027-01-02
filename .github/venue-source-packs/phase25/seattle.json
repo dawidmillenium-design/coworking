@@ -1,0 +1,29 @@
+{
+  "slug": "seattle",
+  "city": "Seattle",
+  "venues": [
+    {
+      "name": "1201 3rd Ave",
+      "operator": "WeWork",
+      "address": "1201 3rd Avenue Seattle, WA 98101",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/1201-3rd-ave--seattle--WA",
+      "evidence": "The operator describes five workspace floors with open lounges and meeting rooms and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$49/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Holyoke Building",
+      "operator": "WeWork",
+      "address": "107 Spring St Seattle, WA 98104",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/holyoke-building--seattle--WA",
+      "evidence": "The operator describes workspace in the historic Holyoke Building in downtown Seattle and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$39/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

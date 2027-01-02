@@ -1,0 +1,29 @@
+{
+  "slug": "budapest",
+  "city": "Budapest",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live capacity, holiday access and any final taxes or fees remain unverified.",
+  "venues": [
+    {
+      "name": "KAPTÁR Coworking",
+      "operator": "KAPTÁR",
+      "address": "4. Révay köz, 1065 Budapest",
+      "services": "Half-day and full-day coworking tickets; temporary shared workspace; dedicated workstations; meeting rooms",
+      "source_url": "https://kaptarbudapest.hu/en/short-term-coworking/",
+      "evidence": "The operator’s single-location short-term coworking page gives the address and lists a full-day ticket 08:00–18:00 for €18 excluding VAT.",
+      "price_status": "€18 + VAT full-day ticket, €14 + VAT half-day ticket; confirm final checkout total",
+      "access_status": "Full-day access 08:00–18:00; operator says no advance registration required, but actual space and holiday arrangements unverified"
+    },
+    {
+      "name": "Impact Hub Budapest",
+      "operator": "Impact Hub Budapest",
+      "address": "1131 Budapest, Babér utca 1-5. “Danubius Ház”",
+      "services": "Coworking day pass; hourly/monthly coworking memberships; meeting and event room access under applicable terms",
+      "source_url": "https://budapest.impacthub.net/memberships/",
+      "evidence": "Membership page advertises a day pass with a listed daily amount of HUF 8,255 and publishes the Danubius Ház address in its contact section.",
+      "price_status": "HUF 8,255/day as displayed; verify VAT breakdown and final total (source has a typographical ambiguity in the pre-tax figure)",
+      "access_status": "Single-day use and payment by cash/card advertised; exact pass-specific opening hours and current availability not verified"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

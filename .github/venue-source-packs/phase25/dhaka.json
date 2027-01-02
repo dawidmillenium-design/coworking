@@ -1,0 +1,29 @@
+{
+  "slug": "dhaka",
+  "city": "Dhaka",
+  "venues": [
+    {
+      "name": "Moar Dhanmondi 27",
+      "operator": "Moar",
+      "address": "Level 7, 27 Shaptak Square, Plot No. 380 (old 2), Road No. 16 (Old 27), Dhanmondi, Dhaka, Bangladesh",
+      "services": "Day pass, coworking memberships, meeting rooms",
+      "source_url": "https://moarbd.com/pages/moar-dhanmondi-27",
+      "evidence": "The location page provides level, building, plot and road and displays the operator's all-locations day-pass product.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; verify capacity, pass-specific access and conditions."
+    },
+    {
+      "name": "Moar Gulshan Link",
+      "operator": "Moar",
+      "address": "Level 5, Navana HR Tower 1, 205, 1 Bir Uttam Mir Shawkat Sarak, Tejgaon, Dhaka, Bangladesh",
+      "services": "Day pass, coworking memberships, meeting rooms",
+      "source_url": "https://moarbd.com/pages/moar-gulshan-link",
+      "evidence": "The specific Gulshan Link page lists its Tejgaon address and shows the day-pass product alongside meeting spaces.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; verify capacity, pass-specific access and conditions."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Actual current seating availability, final price, booking conditions, measured internet performance, quietness and accessibility remain unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "prague",
+  "city": "Prague",
+  "checked_date": "2027-01-02",
+  "unknowns": "Actual desk inventory, holiday operations, final taxes or fees and any date-specific booking restrictions are not verified.",
+  "venues": [
+    {
+      "name": "Impact Hub Prague",
+      "operator": "Impact Hub Czechia",
+      "address": "Drtinova 557/10, 150 00 Prague 5 - Smíchov",
+      "services": "Coworking day pass; monthly shared-workspace plans; fixed desk; meeting and event rooms",
+      "source_url": "https://www.impacthub.cz/en/praha/",
+      "evidence": "Official Prague location page displays the street address, weekday staffed hours 08:30–16:00 and a one-day workspace purchase option valid during opening hours.",
+      "price_status": "Exact day-pass price not displayed on the checked Prague location page",
+      "access_status": "Operator lists opening hours Monday–Friday 08:30–16:00, day pass during opening hours; actual availability and holiday schedule not verified"
+    },
+    {
+      "name": "WorkLounge Forum Karlín",
+      "operator": "WorkLounge",
+      "address": "Forum Karlín, Pernerova 51, 186 00 Prague 8",
+      "services": "Coworking day pass; hot desks; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.worklounge.com/en/locations/forum-karlin",
+      "evidence": "The exact Forum Karlín location page lists this address and a day pass from CZK 600 per person excluding VAT, with staffed reception on weekdays 09:00–17:00.",
+      "price_status": "Operator starting price CZK 600 per person excluding VAT; final quote may vary",
+      "access_status": "Reception weekdays 09:00–17:00, 24/7 for members only; operator day-pass policy states weekday 09:00–17:00 for selected location; actual inventory unverified"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

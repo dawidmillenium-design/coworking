@@ -1,0 +1,29 @@
+{
+  "slug": "bangalore",
+  "city": "Bangalore (Bengaluru)",
+  "venues": [
+    {
+      "name": "WeWork Manyata Redwood",
+      "operator": "WeWork India",
+      "address": "Embassy Manyata Business Park, Block D3, Nagavara, Bangalore, Karnataka 560045, India",
+      "services": "Day-pass desk, private offices, meeting rooms",
+      "source_url": "https://wework.co.in/bangalore/hebbal/manyata-redwood/",
+      "evidence": "The centre page identifies Block D3 and lists a day desk with use of shared amenities.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; confirm booking, actual capacity and conditions."
+    },
+    {
+      "name": "WeWork Embassy One",
+      "operator": "WeWork India",
+      "address": "8, Bellary Rd, Ganganagar, Bangalore, Karnataka 560032, India",
+      "services": "Day-pass desk, private offices, meeting rooms",
+      "source_url": "https://wework.co.in/bangalore/hebbal/embassy-one/",
+      "evidence": "The centre's official location profile lists a precise Bellary Road address and a desk that can be booked for the day.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; confirm booking, actual capacity and conditions."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Actual current seating availability, final price, booking conditions, measured internet performance, quietness and accessibility remain unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

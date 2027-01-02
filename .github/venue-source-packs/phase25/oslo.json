@@ -1,0 +1,29 @@
+{
+  "slug": "oslo",
+  "city": "Oslo",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "CJ Hambros Plass 2C",
+      "operator": "Regus",
+      "address": "C.J. Hambros Plass 2c, 0164 Oslo, Norway",
+      "services": "Daily coworking, dedicated coworking desks, workspace access plans, private offices and meeting rooms",
+      "source_url": "https://www.regus.com/en/no/536",
+      "evidence": "The center's individual location page identifies its address and lists a daily coworking product separately from dedicated desks and access plans.",
+      "price_status": "Operator advertises day coworking from NOK 890 per day; final rate and tax treatment unverified.",
+      "access_status": "Day-pass booking is advertised; 24/7 access is specified for private office and dedicated cowork customers, not assumed for day-pass visitors."
+    },
+    {
+      "name": "Akersgata",
+      "operator": "House of Business",
+      "address": "Akersgata 51, 0180 Oslo, Norway",
+      "services": "Shared office workspace, furnished offices and meeting rooms",
+      "source_url": "https://www.houseofbusiness.com/en/locations/akersgata/",
+      "evidence": "The location page heading and main text identify Akersgata 51 and describe a refurbished shared workspace and furnished offices. The footer contains a separate corporate address; the venue is the specific heading address.",
+      "price_status": "Unknown; no location-specific final desk rate verified.",
+      "access_status": "Shared office rental and viewing offered; casual day-pass or walk-in access not confirmed."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance, physical accessibility and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

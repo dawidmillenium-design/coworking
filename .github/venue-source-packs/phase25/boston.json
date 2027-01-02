@@ -1,0 +1,29 @@
+{
+  "slug": "boston",
+  "city": "Boston",
+  "venues": [
+    {
+      "name": "One Seaport Square",
+      "operator": "WeWork",
+      "address": "77 Sleeper St Boston, MA 02210",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/one-seaport-square--boston--MA",
+      "evidence": "The operator describes workspaces with shared lounges, a classroom and an event space, and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$49/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "501 Boylston St",
+      "operator": "WeWork",
+      "address": "501 Boylston Street Boston, MA 02116",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/501-boylston-st--boston--MA",
+      "evidence": "The operator describes shared lounges, offices and an event space in Back Bay, and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$49/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

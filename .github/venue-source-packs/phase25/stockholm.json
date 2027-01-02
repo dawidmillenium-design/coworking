@@ -1,0 +1,29 @@
+{
+  "slug": "stockholm",
+  "city": "Stockholm",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Drottninggatan 33",
+      "operator": "United Spaces",
+      "address": "Drottninggatan 33, Stockholm, Sweden",
+      "services": "Day-pass workspace, shared coworking lounge, private offices and meeting rooms",
+      "source_url": "https://unitedspaces.com/sv/workspace/drottninggatan-33",
+      "evidence": "The Swedish location page lists the street address and describes a day pass giving access to the shared lounge and workspace for a day.",
+      "price_status": "Unknown; no location-specific final day-pass rate verified.",
+      "access_status": "Day-pass options are advertised; check reception hours and seat availability."
+    },
+    {
+      "name": "Kungsgatan 37",
+      "operator": "United Spaces",
+      "address": "Kungsgatan 37, Stockholm, Sweden",
+      "services": "Day-pass coworking, coworking lounge membership, assigned desks, private offices, meeting rooms",
+      "source_url": "https://unitedspaces.com/sv/workspace/kungsgatan-37",
+      "evidence": "The Swedish location page identifies the address and differentiates one-day lounge access from flexible and assigned-desk memberships.",
+      "price_status": "Unknown; no location-specific final day-pass rate verified.",
+      "access_status": "Operator describes day-pass lounge access during reception hours; booking and walk-in availability unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance, physical accessibility and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

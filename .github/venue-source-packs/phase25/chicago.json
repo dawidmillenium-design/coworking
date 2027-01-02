@@ -1,0 +1,29 @@
+{
+  "slug": "chicago",
+  "city": "Chicago",
+  "venues": [
+    {
+      "name": "167 North Green Street",
+      "operator": "WeWork",
+      "address": "167 North Green Street Chicago, IL 60607",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/167-north-green-street--chicago--IL",
+      "evidence": "The operator describes fourth- and fifth-floor flexible workspaces with common areas, a classroom and event space, and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$39/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "515 N State",
+      "operator": "WeWork",
+      "address": "515 N. State Street 14th Floor Chicago, IL 60654",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/515-n-state--chicago--IL",
+      "evidence": "The operator describes shared workspaces and meeting rooms with audio-visual equipment in River North and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$39/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

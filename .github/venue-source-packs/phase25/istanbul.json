@@ -1,0 +1,29 @@
+{
+  "slug": "istanbul",
+  "city": "Istanbul",
+  "checked_date": "2027-01-02",
+  "unknowns": "Location-specific casual day-pass offering, day-pass rate, exact access hours, membership conditions and live availability are not verified.",
+  "venues": [
+    {
+      "name": "Kolektif House Şişhane",
+      "operator": "Kolektif House",
+      "address": "Nejat Eczacıbaşı Binası Sadi Konuralp Cd., Kat:2 Şişhane, İstanbul",
+      "services": "Nomad coworking membership; Fixed Desk membership; meeting rooms; office solutions",
+      "source_url": "https://kolektifhouse.co/en/locations/sishane",
+      "evidence": "The location page identifies the second-floor Şişhane address and publishes Nomad shared-area membership and Fixed Desk dedicated-workstation offerings.",
+      "price_status": "Location-specific day-pass price not confirmed",
+      "access_status": "Coworking membership products listed; day-pass eligibility, actual access hours, membership terms and seat availability not confirmed"
+    },
+    {
+      "name": "Kolektif House Aksoy Plaza (Maslak)",
+      "operator": "Kolektif House",
+      "address": "Aksoy Plaza, Ahi Evran Caddesi No:06 Kat: L Kolektif House, 34398 Sarıyer/İstanbul",
+      "services": "Nomad coworking membership; Fixed Desk membership; meeting rooms; office solutions",
+      "source_url": "https://kolektifhouse.co/en/locations/aksoy-plaza",
+      "evidence": "The exact Aksoy Plaza branch page gives the address and lists shared-area Nomad and dedicated Fixed Desk membership products.",
+      "price_status": "Location-specific day-pass price not confirmed",
+      "access_status": "Coworking membership products listed; day-pass eligibility, actual access hours, membership terms and seat availability not confirmed"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
