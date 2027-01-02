@@ -1,0 +1,29 @@
+{
+  "slug": "jakarta",
+  "city": "Jakarta",
+  "venues": [
+    {
+      "name": "GoWork Galeon Square",
+      "operator": "GoWork",
+      "address": "Galeon Square, 9th Floor, Jl. M.H. Thamrin No. 10, Jakarta Pusat 10230",
+      "services": "Shared coworking; dedicated desks; private offices; meeting rooms; on-demand workspace",
+      "source_url": "https://go-work.com/locations/jakarta-pusat/galeon-square",
+      "evidence": "Location entry lists shared coworking plans, dedicated desks and opening hours Monday–Friday 09:00–18:00.",
+      "price_status": "Specific day-pass coworking price not confirmed",
+      "access_status": "Listed opening hours Monday–Friday 09:00–18:00; actual day desk access hours and availability not verified"
+    },
+    {
+      "name": "GoWork Senayan City",
+      "operator": "GoWork",
+      "address": "Senayan City, Panin Tower, 15th Floor, Jl. Asia Afrika Lot 19, Jakarta Pusat 10270",
+      "services": "Shared coworking; dedicated desks; private offices; meeting rooms; on-demand workspace",
+      "source_url": "https://go-work.com/locations/jakarta-pusat/senayan-city",
+      "evidence": "Location entry lists flexible coworking memberships and an online workspace booking route; weekdays 09:00–18:00.",
+      "price_status": "Specific day-pass coworking price not confirmed",
+      "access_status": "Listed opening hours Monday–Friday 09:00–18:00; actual day desk access hours and availability not verified"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Day-pass pricing and booking rules, actual seat availability, holiday hours not confirmed.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

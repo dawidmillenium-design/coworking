@@ -1,0 +1,29 @@
+{
+  "slug": "lima",
+  "city": "Lima",
+  "venues": [
+    {
+      "name": "Andrés Reyes 338",
+      "operator": "WeWork",
+      "address": "Avenida Andrés Reyes 338 Lima, Provincia de Lima 15046",
+      "services": "Day-pass coworking; meeting rooms; shared lounges",
+      "source_url": "https://www.wework.com/buildings/andres-reyes-338--lima",
+      "evidence": "The operator lists eight floors of workspace with conference rooms and phone booths, plus a pay-as-you-go coworking day pass.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Jorge Basadre 349",
+      "operator": "WeWork",
+      "address": "Av. Jorge Basadre 349 San Isidro Lima, LIM 15073",
+      "services": "Day-pass coworking; meeting rooms; shared lounges",
+      "source_url": "https://www.wework.com/buildings/jorge-basadre-349--lima",
+      "evidence": "The operator describes five floors of workspace in San Isidro with lounges and conference rooms and offers pay-as-you-go coworking by the day.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

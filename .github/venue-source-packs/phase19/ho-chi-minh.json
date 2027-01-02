@@ -1,0 +1,29 @@
+{
+  "slug": "ho-chi-minh",
+  "city": "Ho Chi Minh City",
+  "venues": [
+    {
+      "name": "The Hive District 1",
+      "operator": "The Hive",
+      "address": "26 Huynh Khuong Ninh, Da Kao, District 1, Ho Chi Minh City",
+      "services": "Hot desk, dedicated desk, private office, meeting rooms, day pass",
+      "source_url": "https://thehive.com/vietnam/district-1/",
+      "evidence": "The location is described as six floors in the central business district, with hot desks and a bookable day pass requiring confirmation.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; operator confirms booking subject to availability"
+    },
+    {
+      "name": "The Hive Thao Dien",
+      "operator": "The Hive",
+      "address": "94 Xuan Thuy, Thao Dien Ward, District 2, Ho Chi Minh City, Vietnam 713385",
+      "services": "Hot desk, dedicated desk, private office, meeting rooms, day pass",
+      "source_url": "https://thehive.com/vietnam/thao-dien/",
+      "evidence": "The exact address and hot desking facilities appear in the venue profile; the day-pass listing explicitly requires confirmed availability.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; operator confirms booking subject to availability"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Final prices, real-time seat availability, visitor terms, internet performance, quietness and accessibility unverified. Administrative district labels are reproduced as the operator lists them.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

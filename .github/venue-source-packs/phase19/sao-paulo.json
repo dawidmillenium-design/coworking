@@ -1,0 +1,29 @@
+{
+  "slug": "sao-paulo",
+  "city": "São Paulo",
+  "venues": [
+    {
+      "name": "Paulista 1374",
+      "operator": "WeWork",
+      "address": "Av. Paulista, 1374 Bela Vista São Paulo, SP 01310-100",
+      "services": "Day-pass coworking; meeting rooms; phone booths",
+      "source_url": "https://www.wework.com/pt-BR/buildings/paulista-1374--sao-paulo",
+      "evidence": "The operator identifies five floors with phone booths and meeting rooms, flexible daily workspaces and a daily pass with a desk-booking link.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Paulista 2537",
+      "operator": "WeWork",
+      "address": "Av. Paulista, 2537 Bela Vista São Paulo, SP 01310-100",
+      "services": "Shared desks; meeting rooms; individual focus spaces",
+      "source_url": "https://www.wework.com/pt-BR/buildings/paulista-2537--sao-paulo",
+      "evidence": "The operator identifies ten floors near Paulista and Consolação, 16 meeting rooms, shared desks and focus rooms; showers and bicycle storage are also described.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Shared desks advertised; confirm day-pass options, availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

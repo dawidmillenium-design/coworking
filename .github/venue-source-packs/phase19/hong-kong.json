@@ -1,0 +1,29 @@
+{
+  "slug": "hong-kong",
+  "city": "Hong Kong",
+  "venues": [
+    {
+      "name": "The Hive Kennedy Town",
+      "operator": "The Hive",
+      "address": "6/F, Cheung Hing Industrial Building, 12P Smithfield Road, Kennedy Town, Hong Kong",
+      "services": "Hot desk, private office, day pass",
+      "source_url": "https://thehive.com/hong-kong/kennedy-town/",
+      "evidence": "The operator lists the sixth-floor location near Kennedy Town MTR and hot desk and day-pass products.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; subject to confirmation"
+    },
+    {
+      "name": "The Hive POHO",
+      "operator": "The Hive",
+      "address": "G/F, 5-13 New Street, Sai Ying Pun, Hong Kong",
+      "services": "Hot desk, dedicated desk, private office, meeting rooms, day pass",
+      "source_url": "https://thehive.com/hong-kong/poho/",
+      "evidence": "The venue page describes shared workspace across four floors; the day-pass booking explicitly requires availability confirmation.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; operator confirms booking subject to availability"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time capacity, final price, access conditions, quietness, internet performance and accessibility unverified. The former Hive Sheung Wan site explicitly says permanently closed and was excluded.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

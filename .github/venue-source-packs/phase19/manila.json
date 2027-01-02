@@ -1,0 +1,29 @@
+{
+  "slug": "manila",
+  "city": "Manila",
+  "venues": [
+    {
+      "name": "Times Plaza",
+      "operator": "Spaces / IWG",
+      "address": "United Nations Avenue / Taft Avenue 12th Floor, Times Plaza, Ermita, Malate, Manila, PHL",
+      "services": "Cowork day pass; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.spacesworks.com/en/ph/3144",
+      "evidence": "Location-specific product list shows a cowork day pass starting at PHP 1,090 per day; 24/7 access explicitly limited to private-office and dedicated cowork customers.",
+      "price_status": "Operator lists from PHP 1,090 per day; subject to changes and availability",
+      "access_status": "Day-pass booking offered online; 24/7 only listed for private-office and dedicated cowork customers; day-pass hours not verified"
+    },
+    {
+      "name": "Adriatico Square",
+      "operator": "Spaces / IWG",
+      "address": "M. Adriatico corner Malvar St., Malate Adriatico Square, Manila, 1004, PHL",
+      "services": "Cowork day pass; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.spacesworks.com/en/ph/7480",
+      "evidence": "Location-specific product list shows a cowork day pass starting at PHP 1,190 per day; address and access conditions shown on same page.",
+      "price_status": "Operator lists from PHP 1,190 per day; subject to changes and availability",
+      "access_status": "Day-pass booking offered online; 24/7 only listed for private-office and dedicated cowork customers; day-pass hours not verified"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Current booking inventory, actual access hours for day passes, holiday arrangements and final payable total not verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

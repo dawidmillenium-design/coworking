@@ -1,0 +1,29 @@
+{
+  "slug": "rio-de-janeiro",
+  "city": "Rio de Janeiro",
+  "venues": [
+    {
+      "name": "Almirante Barroso 81",
+      "operator": "WeWork",
+      "address": "Av. Alm.Barroso, 81 Centro Rio de Janeiro, RJ 20031-004",
+      "services": "Day-pass coworking; dedicated desk inquiry; meeting rooms",
+      "source_url": "https://www.wework.com/pt-BR/buildings/almirante-barroso-81--rio-de-janeiro",
+      "evidence": "The location page lists six floors of coworking and 26 meeting rooms; it includes a daily coworking pass with desk-booking link.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Rio De Janeiro, Mourisco Botafogo",
+      "operator": "Regus",
+      "address": "Praia de Botafogo, 501, Botafogo, Rio de Janeiro",
+      "services": "Daily coworking; dedicated coworking desks; meeting rooms",
+      "source_url": "https://www.regus.com/pt/br/230",
+      "evidence": "The Edifício Mourisco page identifies the workspace at Praia de Botafogo 501 and explicitly lists daily coworking and dedicated desks as location products.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Daily coworking advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

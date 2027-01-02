@@ -1,0 +1,29 @@
+{
+  "slug": "lisbon",
+  "city": "Lisbon",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Second Home Lisbon",
+      "operator": "Second Home",
+      "address": "1st Floor, Time Out Market Lisboa, Mercado da Ribeira, Avenida 24 de Julho, 1200-479 Lisboa, Portugal",
+      "services": "Dedicated desks, roaming desks, single-day coworking passes and bundles",
+      "source_url": "https://secondhome.io/coworking-space-lisbon/",
+      "evidence": "The Lisbon page identifies the market location and directly lists resident, roaming and day-pass products, including Wi-Fi and tea/coffee for day-pass users.",
+      "price_status": "Operator advertises day passes from €25 plus VAT; actual quote/availability not verified.",
+      "access_status": "Operator states day-pass hours Monday–Friday, 08:00–22:00; holiday exceptions apply. Booking availability unknown."
+    },
+    {
+      "name": "50 R. Alexandre Herculano",
+      "operator": "WeWork",
+      "address": "R. Alexandre Herculano 50, Lisboa 1250-011, Portugal",
+      "services": "Monthly coworking membership, flexible private offices and meeting rooms",
+      "source_url": "https://www.wework.com/buildings/50-r-alexandre-herculano--lisbon",
+      "evidence": "The individual building page identifies seven workspace floors in Marquês de Pombal and lists monthly All Access coworking.",
+      "price_status": "No final cost verified; membership pricing varies with commitment and taxes.",
+      "access_status": "Monthly coworking listed; casual day-pass or walk-in access not confirmed."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

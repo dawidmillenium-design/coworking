@@ -1,0 +1,29 @@
+{
+  "slug": "tbilisi",
+  "city": "Tbilisi",
+  "venues": [
+    {
+      "name": "Tsre",
+      "operator": "Tsre",
+      "address": "15 Mikheil Zandukeli St, Tbilisi, Georgia",
+      "services": "Coworking; personal desks; meeting room",
+      "source_url": "https://tsre.co/",
+      "evidence": "Operator site gives this address, describes shared work facilities and states entry is through its mobile app; FAQ says open 24/7.",
+      "price_status": "Current paid day-pass total not confirmed",
+      "access_status": "Official FAQ lists 24/7 and app-based access; exact short-term eligibility and availability not verified"
+    },
+    {
+      "name": "The Hub",
+      "operator": "The Hub",
+      "address": "12 Terenti Graneli Street, Tbilisi, Georgia",
+      "services": "Daily/monthly hot desks; day passes; private offices; meeting rooms",
+      "source_url": "https://thehub.ge/",
+      "evidence": "Operator homepage explicitly advertises daily or monthly open-plan desks and day passes and gives street address.",
+      "price_status": "Day-pass price not confirmed",
+      "access_status": "Day passes listed; access hours, conditions and availability not independently checked"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Current paid rates, desk inventory, day-pass terms and holiday access not verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

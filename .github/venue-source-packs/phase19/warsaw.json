@@ -1,0 +1,29 @@
+{
+  "slug": "warsaw",
+  "city": "Warsaw",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Mindspace Skyliner",
+      "operator": "Mindspace",
+      "address": "Prosta 67, 00-838 Warsaw, Poland",
+      "services": "Open-plan coworking, private office space, meeting rooms",
+      "source_url": "https://www.mindspace.me/warsaw/skyliner/",
+      "evidence": "The operator lists coworking in open-plan areas for freelancers and hybrid teams at its high-rise workspace, distinct from planned Skyliner 2.",
+      "price_status": "Unknown; no location-specific final desk price verified.",
+      "access_status": "Coworking offered; specific casual-access terms, seats and booking availability unverified."
+    },
+    {
+      "name": "Mindspace Koszyki",
+      "operator": "Mindspace",
+      "address": "Koszykowa 61, 00-667 Warsaw, Poland",
+      "services": "Shared coworking spaces, private offices, meeting rooms",
+      "source_url": "https://www.mindspace.me/warsaw/koszyki/",
+      "evidence": "The operator identifies this restored historic building beside Hala Koszyki and lists flexible shared workspaces expressly for freelancers and entrepreneurs.",
+      "price_status": "Unknown; no location-specific final desk price verified.",
+      "access_status": "Coworking offered; specific casual-access terms, seats and booking availability unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, day-pass conditions, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

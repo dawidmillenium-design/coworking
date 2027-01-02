@@ -1,0 +1,29 @@
+{
+  "slug": "dubai",
+  "city": "Dubai",
+  "venues": [
+    {
+      "name": "One Central",
+      "operator": "WeWork",
+      "address": "8th and 9th Floor, The Offices 4, One Central Dubai World Trade Center Dubai, Dubai",
+      "services": "Coworking areas; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/one-central--dubai",
+      "evidence": "Location page lists shared work areas and flexible private offices on floors 8 and 9, with staffed hours Monday–Friday 09:00–18:00.",
+      "price_status": "Day-pass price not confirmed",
+      "access_status": "Staffed hours Monday–Friday 09:00–18:00, weekends closed; day-pass eligibility and access not confirmed"
+    },
+    {
+      "name": "Opera Grand Downtown",
+      "operator": "The Bureau Business Center",
+      "address": "The Bureau Business Center, Opera Grand Building, Ground Floor, Sheikh Mohammed Bin Rashid Blvd, Downtown Dubai, UAE",
+      "services": "Coworking; dedicated desks; private offices",
+      "source_url": "https://thebureaubc.com/opera-grand-downtown/",
+      "evidence": "Official location page identifies a shared workspace in the Opera Grand building and states coworking hours 8AM–7PM, Sundays closed.",
+      "price_status": "Day-pass price not confirmed",
+      "access_status": "Location lists coworking 08:00–19:00 and Sunday closure; day-pass eligibility and availability unconfirmed"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Day-pass offerings/prices, actual availability, holiday hours and customer-specific access rules not confirmed.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
