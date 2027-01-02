@@ -1,0 +1,29 @@
+{
+  "slug": "johannesburg",
+  "city": "Johannesburg",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Workshop17 Firestation",
+      "operator": "Workshop17",
+      "address": "16 Baker Street, Rosebank, Johannesburg 2196, South Africa",
+      "services": "Coworking, flexible memberships, hot desks and dedicated workstations",
+      "source_url": "https://www.workshop17.co.za/firestation",
+      "evidence": "The operator identifies the Rosebank address and provides part-time, flexible and reserved-workstation membership options.",
+      "price_status": "Multiple subscription terms shown; verify current term, daily access rate and all-in cost.",
+      "access_status": "Membership access offered; check pass availability, desk booking and visitor hours at this branch."
+    },
+    {
+      "name": "Workshop17 Hyde Park Corner",
+      "operator": "Workshop17",
+      "address": "North Tower Square, First Floor, Hyde Park Corner, corner of Jan Smuts Avenue and Winnie Mandela Drive, 6th Road, Hyde Park, Johannesburg 2196, South Africa",
+      "services": "Flexible coworking memberships, hot desks, dedicated desks, private workspaces and meeting rooms",
+      "source_url": "https://www.workshop17.co.za/hyde-park-corner",
+      "evidence": "The branch page specifies the first-floor space at Hyde Park Corner and describes flexible membership options, a café and meeting rooms.",
+      "price_status": "Request current workspace or day-access quotation; subscription options vary by term.",
+      "access_status": "Flexible membership advertised; confirm visitor hours, reservation, and short-term entry."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

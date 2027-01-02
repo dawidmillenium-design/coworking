@@ -1,0 +1,29 @@
+{
+  "slug": "houston",
+  "city": "Houston",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Galleria Office Tower I",
+      "operator": "WeWork",
+      "address": "2700 Post Oak Blvd, Houston, TX 77056, USA",
+      "services": "Day-pass coworking; monthly coworking membership; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/galleria-office-tower-i--houston--TX",
+      "evidence": "Official location page provides the Post Oak Boulevard address and a day-pass desk booking link.",
+      "price_status": "Day passes advertised starting at US$39/day; confirm final price and applicable taxes.",
+      "access_status": "Day pass listed; confirm date-specific availability and visitor entry."
+    },
+    {
+      "name": "The Cannon Downtown Houston",
+      "operator": "The Cannon",
+      "address": "1801 Main Street, Houston, TX, USA",
+      "services": "Day-pass coworking; flexible coworking membership; private offices; meeting rooms",
+      "source_url": "https://www.thecannon.com/downtown-houston",
+      "evidence": "The operator identifies its Downtown property at Amegy on Main and offers a day-pass purchase link and flexible memberships.",
+      "price_status": "Reconfirm current quote for Downtown location and selected date; no fixed price asserted.",
+      "access_status": "Day pass advertised; confirm booking, desk inventory and operating hours."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

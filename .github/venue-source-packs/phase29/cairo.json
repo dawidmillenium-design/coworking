@@ -1,0 +1,29 @@
+{
+  "slug": "cairo",
+  "city": "Cairo",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Consoleya Downtown Cairo",
+      "operator": "Consoleya",
+      "address": "5 El-Fadl Street, Bab Al Louq, Abdeen, Cairo, Egypt",
+      "services": "Hot desks, coworking café, private offices and meeting rooms",
+      "source_url": "https://consoleya.com/workspaces",
+      "evidence": "The operator's workspace FAQ identifies the Abdeen address and offers a one-day café pass or a pass covering the entire building, obtainable through its app.",
+      "price_status": "Listed one-day café pass EGP 250; building pass EGP 550. Reconfirm taxes, checkout total and current rates.",
+      "access_status": "One-day passes advertised; confirm visitor identification and hours."
+    },
+    {
+      "name": "New Cube Coworking",
+      "operator": "New Cube",
+      "address": "51 Beirut Street, Flat 111, Floor 11, Heliopolis, Cairo, Egypt",
+      "services": "Shared desks and hourly or full-day coworking",
+      "source_url": "https://www.newcubecoworking.com/shared-space",
+      "evidence": "The shared-space page gives the Heliopolis address and prices desks by the hour and full day. Official contact page https://www.newcubecoworking.com/contact-us confirms address and published opening hours.",
+      "price_status": "Listed EGP 65 per hour or EGP 300 per full day; verify final quote.",
+      "access_status": "Contact page lists daily 09:00–22:00; confirm date-specific hours and desk availability."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

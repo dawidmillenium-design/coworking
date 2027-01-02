@@ -1,0 +1,29 @@
+{
+  "slug": "birmingham",
+  "city": "Birmingham",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "The Jointworks",
+      "operator": "The Jointworks",
+      "address": "45 Frederick Street, Birmingham B1 3HN, United Kingdom",
+      "services": "Day pass; flexible monthly membership; dedicated desks; meeting rooms; private offices",
+      "source_url": "https://thejointworks.com/workspaces/",
+      "evidence": "The Jewellery Quarter workspace page gives its full address and describes daily desk bookings with a choice of available seats, as well as flexible monthly membership and meeting-room access.",
+      "price_status": "Day pass listed at £24 plus VAT; confirm final total.",
+      "access_status": "Choose and book date and seat online; confirm visitor entry and current opening hours."
+    },
+    {
+      "name": "10X at 10 Brindleyplace",
+      "operator": "Spacemade",
+      "address": "10 Brindleyplace, Birmingham B1 2JB, United Kingdom",
+      "services": "Coworking day pass; hot desks; dedicated desks; meeting rooms; private offices",
+      "source_url": "https://www.spacemade.co/locations/birmingham/10x-at-10-brindleyplace/",
+      "evidence": "Location page identifies the Brindleyplace building, coworking desks and bookable weekday daytime passes.",
+      "price_status": "Coworking day pass £30, VAT excluded; reconfirm final rate.",
+      "access_status": "Day passes bookable Monday–Friday 09:00–17:00; date availability unconfirmed."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

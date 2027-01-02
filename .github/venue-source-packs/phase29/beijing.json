@@ -1,0 +1,29 @@
+{
+  "slug": "beijing",
+  "city": "Beijing",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "WeWork Pacific Century Place",
+      "operator": "WeWork China",
+      "address": "Gate 528, Building C, 2A Worker Stadium North Road, Pacific Century Place, Beijing, China",
+      "services": "Dedicated desks, private offices, shared meeting rooms",
+      "source_url": "https://www.wework.cn/en-US/building/yingkezhongxin/",
+      "evidence": "The official location page identifies the Sanlitun building and entrance and advertises dedicated desks, private offices and meeting facilities.",
+      "price_status": "Request current quote; advertised monthly rates may change.",
+      "access_status": "Desk and office enquiries listed; hot desks offered under enterprise access. Individual day-pass terms and operating hours not confirmed."
+    },
+    {
+      "name": "WeWork Wangjing International Business Center",
+      "operator": "WeWork China",
+      "address": "9 Wangjing Jie, Chaoyang District, Beijing, China",
+      "services": "Dedicated desks, private offices, meeting rooms",
+      "source_url": "https://www.wework.cn/en-US/building/wangjingjie/",
+      "evidence": "The location page identifies Wangjing Jie and offers dedicated desks, offices and conference facilities near Wangjing South station.",
+      "price_status": "Request current quote; published monthly rates subject to change.",
+      "access_status": "Desk and office enquiries listed; enterprise access advertised. Individual drop-in terms and hours not confirmed."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

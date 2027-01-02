@@ -1,0 +1,29 @@
+{
+  "slug": "casablanca",
+  "city": "Casablanca",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Commons Zerktouni",
+      "operator": "Commons",
+      "address": "179 Angle des Boulevards de Londres et de la Résistance, Casablanca 20250, Morocco",
+      "services": "Single-day passes, hot desks, dedicated desks, private offices and meeting rooms",
+      "source_url": "https://www.commons.work/casablanca/zerktouni",
+      "evidence": "The operator's central Casablanca branch profile provides the address, identifies dedicated and flexible desks, and explicitly offers day passes.",
+      "price_status": "Request current day-pass fee and verify final total.",
+      "access_status": "Single-day access advertised; member access is described as 24/7, but confirm the day-pass entry window and reservation."
+    },
+    {
+      "name": "Mow Coworking",
+      "operator": "Mow",
+      "address": "20 Rue Ahmed Nassiri, Quartier Palmier, Casablanca 20000, Morocco",
+      "services": "Shared open workspace, private boxes, meeting rooms and event space",
+      "source_url": "https://mow.ma/book-a-tour/",
+      "evidence": "The operator's reservation page identifies its Palmier address and lets prospective visitors choose an open desk area, private box, meeting room or event space when making an inquiry.",
+      "price_status": "No confirmed day-pass quote; request current prices and fees.",
+      "access_status": "Operator offers a reservation inquiry; verify actual short-term entry, hours and desk allocation."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "manchester",
+  "city": "Manchester",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "WeWork 1 St Peter’s Square",
+      "operator": "WeWork",
+      "address": "1 St Peter’s Square, Manchester M2 3DE, United Kingdom",
+      "services": "Coworking day pass; membership; meeting rooms; private offices",
+      "source_url": "https://www.wework.com/en-GB/buildings/one-st-peter-s-square--manchester",
+      "evidence": "The location page identifies the building and advertises pay-as-you-go desk bookings, meeting rooms and monthly access near St Peter’s Square Metrolink.",
+      "price_status": "Day pass starting at £35 plus applicable taxes; reconfirm current checkout price.",
+      "access_status": "Day-pass booking available; confirm access hours and desk availability."
+    },
+    {
+      "name": "WeWork Dalton Place",
+      "operator": "WeWork",
+      "address": "Dalton Place, 29 John Dalton Street, Manchester M2 6FW, United Kingdom",
+      "services": "Coworking day pass; membership; meeting rooms; private offices",
+      "source_url": "https://www.wework.com/buildings/dalton-place--manchester",
+      "evidence": "The official page identifies the John Dalton Street premises and a mix of shared desks, private workspaces and meeting rooms, with daily desks available to book.",
+      "price_status": "Day pass starting at £35 plus applicable taxes; reconfirm current checkout price.",
+      "access_status": "Day-pass booking available; confirm access hours and desk availability."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

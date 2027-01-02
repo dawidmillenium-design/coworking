@@ -1,0 +1,29 @@
+{
+  "slug": "essen",
+  "city": "Essen",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Rivvers Essen-Lindenallee",
+      "operator": "Rivvers",
+      "address": "Lindenallee 41, 45127 Essen, Germany",
+      "services": "Coworking hot desks; day pass; memberships; offices; meeting rooms",
+      "source_url": "https://rivvers.de/essen/coworking-space-essen-lindenallee/",
+      "evidence": "The dedicated city-centre location page lists the street address, open desks, separate focus areas and daily or membership-based coworking.",
+      "price_status": "Day rates displayed with different amounts plus VAT; request a current quotation.",
+      "access_status": "Listed staffed hours Monday–Friday 09:00–16:00; confirm exact day-pass entry times separately from member access."
+    },
+    {
+      "name": "Rivvers Essen-Rüttenscheid",
+      "operator": "Rivvers",
+      "address": "Dorotheenstraße 5, 45130 Essen, Germany",
+      "services": "Flexible and fixed desks; day pass; memberships; private offices; meeting rooms",
+      "source_url": "https://rivvers.de/essen/coworking-space-essen-ruettenscheid/",
+      "evidence": "The Rüttenscheid branch page identifies its RüKarree location, flexible workspaces and daily or membership-based coworking.",
+      "price_status": "Day rates displayed with different amounts plus VAT; request a current quotation.",
+      "access_status": "Listed staffed hours Monday–Friday 09:00–16:00; ring entrance bell and confirm day-pass times."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

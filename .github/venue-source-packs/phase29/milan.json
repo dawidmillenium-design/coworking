@@ -1,0 +1,29 @@
+{
+  "slug": "milan",
+  "city": "Milan",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "YoRoom Isola",
+      "operator": "YoRoom",
+      "address": "Via Pastrengo 14, 20159 Milano, Italy",
+      "services": "Non-dedicated desk day, half-day or hourly access; multi-entry passes",
+      "source_url": "https://yoroom.it/en/soluzione/daily-coworking/",
+      "evidence": "YoRoom’s daily coworking page publishes full, half and hourly desk access in Isola, with its Milan address and opening times.",
+      "price_status": "YODAY listed at €33 plus VAT; reconfirm at checkout.",
+      "access_status": "Full-day pass on weekdays 09:00–19:00; confirm date availability."
+    },
+    {
+      "name": "WAO Isola",
+      "operator": "WAO Spaces",
+      "address": "Via Luigi Porro Lambertenghi 7, Milano, Italy",
+      "services": "Day desk; coworking; private offices; meeting rooms; phone booths",
+      "source_url": "https://waospaces.it/coworking/en/locations/isola",
+      "evidence": "The operator's dedicated Isola location page identifies its address, bookable day desks, private offices and meeting rooms.",
+      "price_status": "Day desk listed at €25 per person, VAT included; reconfirm at checkout.",
+      "access_status": "Day-desk booking available; verify visitor entrance and booking hours, rather than assume member badge hours apply."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

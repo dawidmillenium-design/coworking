@@ -1,0 +1,29 @@
+{
+  "slug": "shanghai",
+  "city": "Shanghai",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "WeWork Shanghai Plaza",
+      "operator": "WeWork China",
+      "address": "4F, 138 Huaihai Middle Road, Huangpu District, Shanghai, China",
+      "services": "Dedicated desks, private offices, meeting rooms; enterprise-access hot desks",
+      "source_url": "https://www.wework.cn/en-US/building/shanghai-plaza/",
+      "evidence": "The official location page identifies the fourth-floor address and lists dedicated desks and private offices, with meeting facilities and a Dashijie metro connection.",
+      "price_status": "Request a current quote; advertised monthly rates may change.",
+      "access_status": "Dedicated desk/office enquiries available; hot desks or day offices advertised through contracted enterprise access. Individual day-pass terms and hours not confirmed."
+    },
+    {
+      "name": "WeWork 696 Weihai Lu",
+      "operator": "WeWork China",
+      "address": "696 Weihai Road, Jing'an District, Shanghai, China",
+      "services": "Dedicated desks, private offices, meeting rooms; enterprise-access hot desks",
+      "source_url": "https://www.wework.cn/en-US/building/weihailu/",
+      "evidence": "The official location page identifies the Weihai Road address, offers dedicated workstations and offices, and describes communal meeting facilities near West Nanjing Road.",
+      "price_status": "Request current quote; advertised monthly rates may change.",
+      "access_status": "Dedicated desk/office enquiries available; enterprise access is advertised. Individual day-pass terms and hours not confirmed."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
