@@ -1,0 +1,43 @@
+{
+  "slug": "washington-dc",
+  "city": "Washington D.C.",
+  "checked_date": "2027-01-02",
+  "source": "https://github.com/dawidmillenium-design/globalcoworkingwithmatchamaya/blob/da471f8cd6b1551ce67c390ef9f2b54964b9b4f6/.github/phase35-practical-city-ledger.json",
+  "story": "145-matcha-maya-washington-d-c-coworking-customer-journey.html",
+  "venues": [
+    {
+      "name": "WeWork 700 K Street NW",
+      "operator": "WeWork",
+      "address": "700 K Street Northwest, Washington, DC 20001",
+      "source_url": "https://www.wework.com/buildings/700-k-street-northwest--washington-DC",
+      "evidence": "WeWork identifies its 700 K Street NW location in the Mount Vernon Square area, with daily coworking and meeting facilities.",
+      "services": "WeWork identifies its 700 K Street NW location in the Mount Vernon Square area, with daily coworking and meeting facilities.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 403,
+        "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+        "source_title": "700 K Street NW - Coworking Space in Washington DC | WeWork",
+        "method": "web retrieval of primary operator page; location content crawled today"
+      }
+    },
+    {
+      "name": "WeWork 200 Massachusetts Avenue NW",
+      "operator": "WeWork",
+      "address": "200 Massachusetts Avenue Northwest, Washington, DC 20001",
+      "source_url": "https://www.wework.com/buildings/200-massachusetts-ave-nw--washington-DC",
+      "evidence": "The 200 Massachusetts Avenue NW location near Union Station and the East End also advertises day access.",
+      "services": "The 200 Massachusetts Avenue NW location near Union Station and the East End also advertises day access.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 403,
+        "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+        "source_title": "200 Massachusetts Ave NW - Coworking Space in East End DC | WeWork",
+        "method": "web retrieval of primary operator page; location content crawled today"
+      }
+    }
+  ]
+}

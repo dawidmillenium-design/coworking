@@ -1,0 +1,43 @@
+{
+  "slug": "lagos",
+  "city": "Lagos",
+  "checked_date": "2027-01-02",
+  "source": "https://github.com/dawidmillenium-design/globalcoworkingwithmatchamaya/blob/da471f8cd6b1551ce67c390ef9f2b54964b9b4f6/.github/phase35-practical-city-ledger.json",
+  "story": "026-matcha-maya-lagos-coworking-customer-journey.html",
+  "venues": [
+    {
+      "name": "Regus Landmark House",
+      "operator": "Regus",
+      "address": "52–54 Isaac John Street, 2nd Floor, GRA-Ikeja, Lagos, Nigeria",
+      "source_url": "https://www.regus.com/en/ng/5765",
+      "evidence": "Regus identifies Landmark House on Isaac John Street in GRA-Ikeja and provides a coworking day-pass booking route plus meeting rooms.",
+      "services": "Regus identifies Landmark House on Isaac John Street in GRA-Ikeja and provides a coworking day-pass booking route plus meeting rooms.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 200,
+        "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+        "source_title": "Office Space, Coworking & Meeting Rooms at Landmark House (100271) | Regus",
+        "method": "web retrieval of primary operator page; location content crawled today"
+      }
+    },
+    {
+      "name": "Regus Mulliner Towers",
+      "operator": "Regus",
+      "address": "39 Alfred Rewane Road, 2nd floor, Lagos, Nigeria",
+      "source_url": "https://www.regus.com/en/ng/4038",
+      "evidence": "Its Mulliner Towers location page identifies Alfred Rewane Road in Ikoyi, advertises daily coworking and room bookings, and reserves its listed 24-hour access for private-office and dedicated cowork customers.",
+      "services": "Its Mulliner Towers location page identifies Alfred Rewane Road in Ikoyi, advertises daily coworking and room bookings, and reserves its listed 24-hour access for private-office and dedicated cowork customers.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 200,
+        "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+        "source_title": "Office Space, Coworking & Meeting Rooms at Mulliner Towers (101233) | Regus",
+        "method": "web retrieval of primary operator page; location content crawled today"
+      }
+    }
+  ]
+}
