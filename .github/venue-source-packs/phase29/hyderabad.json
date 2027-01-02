@@ -1,0 +1,29 @@
+{
+  "slug": "hyderabad",
+  "city": "Hyderabad",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "WeWork Phoenix H10",
+      "operator": "WeWork India",
+      "address": "Tower 2, 6th floor, Phoenix H10, Phoenix SEZ Access Road, Phase 2, HITEC City, Hyderabad, Telangana 500081, India",
+      "services": "Coworking desks, private offices and meeting rooms",
+      "source_url": "https://wework.co.in/hyderabad/hitec-city/phoenix-h10/",
+      "evidence": "The official location page identifies the tower and sixth floor and advertises coworking, private offices and meeting rooms; the official Hyderabad day-pass page also names this centre (https://wework.co.in/workspaces/on-demand/day-pass/hyderabad/).",
+      "price_status": "Request current centre-specific day-pass quote.",
+      "access_status": "Day pass advertised; confirm selected date, available seat and access requirements."
+    },
+    {
+      "name": "WeWork Raheja Mindspace",
+      "operator": "WeWork India",
+      "address": "Building 9, Raheja Mindspace IT Park, Mindspace–Madhapur Road, HITEC City, Hyderabad, Telangana 500079, India",
+      "services": "Coworking, private offices, communal work areas and meeting rooms",
+      "source_url": "https://wework.co.in/hyderabad/madhapur/raheja-mindspace/",
+      "evidence": "The centre profile confirms Building 9 in Raheja Mindspace IT Park and describes collaborative workspace and meeting rooms; the official Hyderabad day-pass page also lists this centre (https://wework.co.in/workspaces/on-demand/day-pass/hyderabad/).",
+      "price_status": "Request current centre-specific day-pass quote.",
+      "access_status": "Day pass advertised; confirm selected date, available seat and access requirements."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

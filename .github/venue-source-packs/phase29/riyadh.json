@@ -1,0 +1,29 @@
+{
+  "slug": "riyadh",
+  "city": "Riyadh",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "The Space Alia Plaza",
+      "operator": "The Space",
+      "address": "Alia Plaza, Abu Bakr Al Siddiq Road, Al Rabi, Riyadh 13316, Saudi Arabia",
+      "services": "Hot desks, dedicated desks, private offices and meeting rooms",
+      "source_url": "https://the-space.me/alia-plaza",
+      "evidence": "The branch page identifies its Al Rabi address and lists flexible and reserved desks, lockable offices and hourly meeting-room rental.",
+      "price_status": "Request a current quote and confirm any taxes or fees.",
+      "access_status": "Branch lists Sunday–Thursday 09:00–17:00; day-pass availability, membership terms and holiday exceptions need confirmation."
+    },
+    {
+      "name": "Servcorp Al Akaria Plaza",
+      "operator": "Servcorp",
+      "address": "Level 6, Gate D, Al Akaria Plaza, Olaya Street, Al Olaya, Riyadh 11622, Saudi Arabia",
+      "services": "Hot desks, dedicated desks and meeting rooms",
+      "source_url": "https://www.servcorp.com.sa/en/coworking/locations/riyadh/al-akaria-plaza/",
+      "evidence": "The operator identifies its sixth-floor location and details shared hot-desking and dedicated desk packages; its FAQ also describes short-term options.",
+      "price_status": "Monthly packages displayed: hot desk SAR 880, dedicated desk SAR 2,000. Set-up charges and terms differ; confirm current short-term and all-in price.",
+      "access_status": "Regular business-hours hot desk access; extended access depends on package. Confirm ID requirements and reservation."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

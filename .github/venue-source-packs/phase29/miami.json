@@ -1,0 +1,29 @@
+{
+  "slug": "miami",
+  "city": "Miami",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Brickell City Centre",
+      "operator": "WeWork",
+      "address": "78 SW 7th Street, Miami, FL 33130, USA",
+      "services": "Day-pass coworking; monthly coworking membership; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/brickell-city-centre--miami--FL",
+      "evidence": "Operator lists the Brickell address, a quiet library and a day-pass desk booking product.",
+      "price_status": "Day passes advertised starting at US$49/day; confirm applicable taxes and final quote.",
+      "access_status": "Day pass listed; staffed hours published as Mon–Fri 8am–5pm, weekends closed; confirm date-specific entry."
+    },
+    {
+      "name": "Wynwood Garage",
+      "operator": "WeWork",
+      "address": "360 NW 27th Street, Miami, FL 33127, USA",
+      "services": "Day-pass coworking; monthly coworking membership; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/wynwood-garage--miami--FL",
+      "evidence": "Official location page confirms the Wynwood Arts District address and provides a desk-booking link for day passes.",
+      "price_status": "Day passes advertised starting at US$45/day; confirm applicable taxes and final quote.",
+      "access_status": "Day pass listed; staffed hours published as Mon–Fri 8am–5pm, weekends closed; confirm date-specific entry."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

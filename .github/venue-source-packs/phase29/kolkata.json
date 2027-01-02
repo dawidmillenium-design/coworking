@@ -1,0 +1,29 @@
+{
+  "slug": "kolkata",
+  "city": "Kolkata",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Blob Coworking",
+      "operator": "Blob (Utopian Box Ventures LLP)",
+      "address": "7th floor, Yamuna Building, 86 Golaghata Road, Kolkata 700048, India",
+      "services": "Day passes, flexible desks, conference areas and lounge workspace",
+      "source_url": "https://beatblob.com/daypass",
+      "evidence": "The operator's day-pass page gives the Golaghata Road address, lists the INR 500 day pass and advises booking a day ahead even though walk-ins are welcomed.",
+      "price_status": "INR 500/day listed; confirm taxes and final price.",
+      "access_status": "Day-pass access advertised; advance reservation encouraged; confirm current hours and seat availability."
+    },
+    {
+      "name": "Regus RDB Boulevard 5F",
+      "operator": "Regus",
+      "address": "5th floor, BP Block, Sector V, Salt Lake, Kolkata, West Bengal 700091, India",
+      "services": "Coworking, offices, meeting rooms, common areas",
+      "source_url": "https://www.regus.com/en/in/4949",
+      "evidence": "Regus identifies this Salt Lake location and lists coworking and meeting facilities. It specifies 24/7 entry for private-office and dedicated-coworking customers only.",
+      "price_status": "Request actual day-use quote; published access-plan daily-equivalent prices are not verified one-off day-pass rates.",
+      "access_status": "Coworking access plans available. Confirm visitor hours and whether a one-off desk booking is possible."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "monterrey",
+  "city": "Monterrey",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Calle Washington 1400",
+      "operator": "WeWork",
+      "address": "Calle Washington 1400, Monterrey, Nuevo León 64000, Mexico",
+      "services": "Day-pass coworking; monthly coworking membership; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/calle-washington-1400--monterrey",
+      "evidence": "Official listing identifies two floors in central Monterrey and gives a day-pass booking link.",
+      "price_status": "Day passes advertised starting at MEX$732/day; confirm taxes and final total.",
+      "access_status": "Day pass listed; check current booking availability and entry conditions."
+    },
+    {
+      "name": "Avenida Constitución 2050",
+      "operator": "WeWork",
+      "address": "Miguel Hidalgo y Costilla 2404, Monterrey, Nuevo León 64060, Mexico (address displayed by operator)",
+      "services": "Monthly coworking membership; private offices; conference rooms",
+      "source_url": "https://www.wework.com/buildings/avenida-constitucion-2050--monterrey",
+      "evidence": "The operator names the center Avenida Constitución 2050 but publishes Miguel Hidalgo y Costilla 2404 for its street address; it lists coworking membership. Confirm exact entrance.",
+      "price_status": "Monthly coworking membership advertised from MEX$4,069/mo; verify final terms and quote.",
+      "access_status": "Monthly coworking listed; no location-specific day pass confirmed."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

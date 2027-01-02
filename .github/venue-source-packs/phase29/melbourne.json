@@ -1,0 +1,29 @@
+{
+  "slug": "melbourne",
+  "city": "Melbourne",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "WeWork 120 Spencer Street",
+      "operator": "WeWork",
+      "address": "Level 22, 120 Spencer Street, Melbourne VIC 3000, Australia",
+      "services": "Day pass; coworking memberships; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/en-GB/buildings/120-spencer-st--melbourne",
+      "evidence": "The location page identifies Level 22 opposite Southern Cross Station and lists daily desk bookings and hourly room bookings.",
+      "price_status": "Day pass starting A$60 plus applicable taxes; confirm current checkout total.",
+      "access_status": "Listed staffed hours Monday–Friday 08:30–17:00; confirm desk access conditions for chosen date."
+    },
+    {
+      "name": "WeWork 222 Exhibition Street",
+      "operator": "WeWork",
+      "address": "222 Exhibition Street, Melbourne VIC 3000, Australia",
+      "services": "Day pass; coworking memberships; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/222-exhibition-st--melbourne",
+      "evidence": "The operator’s page identifies the Exhibition Street building near Parliament Station and lists bookable day desks, dedicated desks and meeting rooms.",
+      "price_status": "Day pass starting A$60 plus applicable taxes; confirm current checkout total.",
+      "access_status": "Listed staffed hours Monday–Friday 08:30–17:00; confirm desk access conditions for chosen date."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

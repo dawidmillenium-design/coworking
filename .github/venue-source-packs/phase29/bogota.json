@@ -1,0 +1,29 @@
+{
+  "slug": "bogota",
+  "city": "Bogota",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Calle 26 #92-32",
+      "operator": "WeWork",
+      "address": "Calle 26 #92-32, Bogotá 110911, Colombia",
+      "services": "Day-pass coworking; monthly coworking membership; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/calle-26-92-32--bogota",
+      "evidence": "Operator identifies its Connecta Business Center location in Fontibón, gives its precise address and provides a day-pass desk-booking link.",
+      "price_status": "Day passes advertised starting at COL$120,000/day; tax and availability may affect final price.",
+      "access_status": "Day pass listed; confirm entry and availability."
+    },
+    {
+      "name": "Calle 81 #11-08",
+      "operator": "WeWork",
+      "address": "Calle 81 #11-08, Bogotá 110221, Colombia",
+      "services": "Day-pass coworking; monthly coworking membership; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/calle-81-11-08--bogota",
+      "evidence": "Official listing identifies a four-floor coworking property in El Retiro and offers a day-pass reservation link.",
+      "price_status": "Day passes advertised starting at COL$120,000/day; check current total.",
+      "access_status": "Day pass listed; staffed hours published as Mon–Fri 9am–6pm, weekends closed; confirm access for intended date."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

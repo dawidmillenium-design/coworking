@@ -1,0 +1,29 @@
+{
+  "slug": "guadalajara",
+  "city": "Guadalajara",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "Midtown Jalisco",
+      "operator": "WeWork",
+      "address": "Avenida Adolfo López Mateos Norte 95, Italia Providencia, Guadalajara, Jalisco 44648, Mexico",
+      "services": "Day-pass coworking; monthly coworking membership; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/midtown-jalisco--guadalajara",
+      "evidence": "Location page confirms the Italia Providencia address and features a day-pass desk booking link.",
+      "price_status": "Day passes advertised starting at MEX$732/day; verify taxes and final total.",
+      "access_status": "Day pass listed; confirm current hours and date availability."
+    },
+    {
+      "name": "Avenida de las Américas 1254",
+      "operator": "WeWork",
+      "address": "Avenida de las Américas 1254, Country Club, Guadalajara, Jalisco 44610, Mexico",
+      "services": "Monthly coworking membership; private offices",
+      "source_url": "https://www.wework.com/buildings/avenida-de-las-americas-1254--guadalajara",
+      "evidence": "Operator describes four floors of shared workspace in a tower and lists monthly coworking plans; a day-pass booking product is not currently shown on this location page.",
+      "price_status": "Monthly coworking membership advertised from MEX$4,069/mo; confirm terms, taxes and current quote.",
+      "access_status": "Monthly coworking listed; day-pass access not confirmed for this venue."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

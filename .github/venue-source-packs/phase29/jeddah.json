@@ -1,0 +1,29 @@
+{
+  "slug": "jeddah",
+  "city": "Jeddah",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "The Space Tasheel",
+      "operator": "The Space",
+      "address": "Tasheel Commercial Plaza, Souweid Ibn Sakhr Street, Al Mohammadiyah, Jeddah, Saudi Arabia",
+      "services": "Hot desks, dedicated desks, private offices, meeting rooms and event space",
+      "source_url": "https://the-space.me/tasheel",
+      "evidence": "The operator identifies the Tasheel Commercial Plaza branch on Souweid Ibn Sakhr Street and describes both shared and reserved desks plus meeting and event rooms.",
+      "price_status": "Request current workspace pricing and any extra fees.",
+      "access_status": "Branch lists Sunday–Thursday 09:00–17:00; confirm visitor arrangements and short-term access."
+    },
+    {
+      "name": "Servcorp Al Murjanah Tower",
+      "operator": "Servcorp",
+      "address": "Level 7, Al Murjanah Tower, corner of Prince Sultan and Alkayyal Streets, Jeddah, Saudi Arabia",
+      "services": "Hot desks, meeting rooms, video conferencing and private call booths",
+      "source_url": "https://www.servcorp.com.sa/en/coworking/locations/jeddah/al-murjanah-tower/",
+      "evidence": "The coworking profile identifies the seventh floor of the tower and explains a monthly hot-desk package and reception check-in for visitors.",
+      "price_status": "Hot-desk package is listed at SAR 790/month; confirm set-up fees, short-term rates, taxes and current quote.",
+      "access_status": "Business-hours hot desk with optional extended access; verify membership conditions and visitor arrangements."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

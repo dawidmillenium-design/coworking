@@ -1,0 +1,29 @@
+{
+  "slug": "guangzhou",
+  "city": "Guangzhou",
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, all-in price, visitor entry rules, holiday hours, actual internet performance and accessibility are not independently verified.",
+  "venues": [
+    {
+      "name": "WeWork NEO Metropolis",
+      "operator": "WeWork China",
+      "address": "232–258 Zhongshan 6th Road, Yuexiu District, Guangzhou 510045, China",
+      "services": "Flexible workspace, dedicated desks, private offices, meeting rooms",
+      "source_url": "https://www.wework.cn/en-US/building/neo-metropolis/",
+      "evidence": "The location page identifies the Zhongshan Road address by Ximenkou station and describes hot desks, dedicated workstations and flexible offices.",
+      "price_status": "Request current quote; advertised monthly rates may change.",
+      "access_status": "Desk and office enquiries; FlexJoy enterprise access advertised. Individual day-pass rate, terms and opening hours not confirmed."
+    },
+    {
+      "name": "WeWork Yuexiu Financial Building",
+      "operator": "WeWork China",
+      "address": "28 Zhujiang East Road, Tianhe District, Guangzhou, Guangdong, China",
+      "services": "Private offices, meeting rooms, hot desks via enterprise access",
+      "source_url": "https://www.wework.cn/en-US/building/yuexiujinrong/",
+      "evidence": "The official location page identifies the Zhujiang New Town address and states that the operator occupies the 65th and 66th floors, with hot desks and day offices advertised through enterprise access.",
+      "price_status": "Request current quote; no verified individual day-pass price.",
+      "access_status": "Private office and enterprise-access enquiries listed; confirm personal drop-in terms, entry and availability."
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
