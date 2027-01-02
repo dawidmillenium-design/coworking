@@ -1,0 +1,43 @@
+{
+  "slug": "nagoya",
+  "city": "Nagoya",
+  "checked_date": "2027-01-02",
+  "source": "https://github.com/dawidmillenium-design/globalcoworkingwithmatchamaya/blob/da471f8cd6b1551ce67c390ef9f2b54964b9b4f6/.github/phase35-practical-city-ledger.json",
+  "story": "049-matcha-maya-nagoya-coworking-customer-journey.html",
+  "venues": [
+    {
+      "name": "Spaces Hanaguruma Building North",
+      "operator": "Spaces",
+      "address": "5-chōme-4-14 Meieki, Hanaguruma Building North, 1–2F, Nakamura Ward, Nagoya",
+      "source_url": "https://www.spacesworks.com/en/jp/5332",
+      "evidence": "The Spaces Hanaguruma Building North page places the workspace in Meieki, Nakamura Ward, and advertises day-pass coworking and bookable meeting rooms.",
+      "services": "The Spaces Hanaguruma Building North page places the workspace in Meieki, Nakamura Ward, and advertises day-pass coworking and bookable meeting rooms.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 200,
+        "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+        "source_title": "Coworking, Offices, and Meeting Rooms at Hanaguruma Building North (450-0002) | Spaces",
+        "method": "web retrieval of primary operator page; location content crawled today"
+      }
+    },
+    {
+      "name": "Regus Sakae Gas Building",
+      "operator": "Regus",
+      "address": "3-15-33 Sakae, 13F, Naka-ku, Nagoya, Aichi 460-0008, Japan",
+      "source_url": "https://www.regus.com/en/jp/4346",
+      "evidence": "Regus’s Sakae Gas Building location identifies level 13 in Naka-ku and offers a cowork day-pass booking path; it distinguishes member-only round-the-clock access.",
+      "services": "Regus’s Sakae Gas Building location identifies level 13 in Naka-ku and offers a cowork day-pass booking path; it distinguishes member-only round-the-clock access.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 200,
+        "direct_http_outcome": "JavaScript/challenge shell; not substantive page",
+        "source_title": "Office Space, Coworking & Meeting Rooms at Sakae Gas Building (460-0008) | Regus",
+        "method": "web retrieval of primary operator page; location content crawled today"
+      }
+    }
+  ]
+}

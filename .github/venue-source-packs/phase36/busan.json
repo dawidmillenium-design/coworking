@@ -1,0 +1,43 @@
+{
+  "slug": "busan",
+  "city": "Busan",
+  "checked_date": "2027-01-02",
+  "source": "https://github.com/dawidmillenium-design/globalcoworkingwithmatchamaya/blob/da471f8cd6b1551ce67c390ef9f2b54964b9b4f6/.github/phase35-practical-city-ledger.json",
+  "story": "146-matcha-maya-busan-coworking-customer-journey.html",
+  "venues": [
+    {
+      "name": "BASE21",
+      "operator": "BASE21",
+      "address": "513 Suyeong-ro, Suyeong-gu, Busan, South Korea",
+      "source_url": "https://base21.space/",
+      "evidence": "BASE21 identifies its Suyeong-ro 513 workspace near Gwangalli, with short visits, day passes, dedicated desks and bookable meeting rooms.",
+      "services": "BASE21 identifies its Suyeong-ro 513 workspace near Gwangalli, with short visits, day passes, dedicated desks and bookable meeting rooms.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 200,
+        "direct_http_outcome": "readable named location",
+        "source_title": "BASE21 - Coworking Space in Busan  ",
+        "method": "direct HTTP HTML title/location"
+      }
+    },
+    {
+      "name": "WeWork BIFC",
+      "operator": "WeWork",
+      "address": "11F, 133 Jeonpo-daero, Nam-gu, Busan, South Korea",
+      "source_url": "https://www.wework.com/buildings/bifc--busan",
+      "evidence": "The WeWork BIFC profile locates the workspace in Nam-gu at 133 Jeonpo-daero in the Munhyeon Financial District. It describes office and meeting products and monthly coworking access, not an established one-day pass.",
+      "services": "The WeWork BIFC profile locates the workspace in Nam-gu at 133 Jeonpo-daero in the Munhyeon Financial District. It describes office and meeting products and monthly coworking access, not an established one-day pass.",
+      "access_status": "Confirm visitor eligibility and staffed entry for the requested date.",
+      "price_status": "Request a current written quote.",
+      "link_check": {
+        "checked_date": "2027-01-02",
+        "direct_http_status": 403,
+        "direct_http_outcome": "HTTP 403; not a confirmed broken source",
+        "source_title": "BIFC - Office Space in Nam-gu | WeWork",
+        "method": "web retrieval of primary operator page; location content crawled today"
+      }
+    }
+  ]
+}
