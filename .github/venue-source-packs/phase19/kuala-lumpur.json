@@ -1,0 +1,29 @@
+{
+  "slug": "kuala-lumpur",
+  "city": "Kuala Lumpur",
+  "venues": [
+    {
+      "name": "Common Ground Damansara Heights",
+      "operator": "Common Ground",
+      "address": "Wisma Uoa Damansara II, Penthouse 16-1 Level 16, No 6, Changkat Semantan, Bukit Damansara, 50490 Kuala Lumpur",
+      "services": "Hot desk, fixed desk, day pass, private office",
+      "source_url": "https://www.commonground.work/malaysia/damansara-heights/",
+      "evidence": "The venue page lists its precise Bukit Damansara address and hot desk/day pass products, alongside office facilities.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; check availability and access terms"
+    },
+    {
+      "name": "Common Ground Mont Kiara",
+      "operator": "Common Ground",
+      "address": "Level 13 & 13A, Wisma Mont Kiara, 1, Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur",
+      "services": "Hot desk, fixed desk, day pass, private office",
+      "source_url": "https://www.commonground.work/mont-kiara/",
+      "evidence": "The operator describes a two-level coworking venue above the mall and lists a hot desk and a day pass.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; check availability and access terms"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time desk availability, actual visit access, prices, internet performance, quietness and accessibility are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

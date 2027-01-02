@@ -1,0 +1,29 @@
+{
+  "slug": "tokyo",
+  "city": "Tokyo",
+  "venues": [
+    {
+      "name": "JustCo Shibuya Hikarie",
+      "operator": "JustCo",
+      "address": "Shibuya Hikarie, 33rd fl, 2-21-1 Shibuya, Shibuya-ku, Tokyo 150-8510",
+      "services": "Monthly hot desk, day hot desk, serviced offices",
+      "source_url": "https://www.justcoglobal.com/en-jp/centre/justco-shibuya-hikarie/",
+      "evidence": "The centre page places the workspace on floor 33 of the station-connected building and explicitly lists monthly and daily hot desk products.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day hot desk product listed; confirm booking and access"
+    },
+    {
+      "name": "JP Tower",
+      "operator": "The Executive Centre",
+      "address": "Level 11 & 14, JP Tower, 2-7-2 Marunouchi, Chiyoda-ku, Tokyo 100-7014, Japan",
+      "services": "On-demand coworking, meeting rooms, event spaces, private offices",
+      "source_url": "https://www.executivecentre.com/office-space/jp-tower-tokyo/",
+      "evidence": "The location profile lists the two floors and identifies on-demand coworking as a service.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "On-demand coworking listed; day-pass conditions not verified"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time seating, pricing, walk-in access, internet performance, quietness and accessibility unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

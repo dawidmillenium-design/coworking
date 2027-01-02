@@ -1,0 +1,29 @@
+{
+  "slug": "buenos-aires",
+  "city": "Buenos Aires",
+  "venues": [
+    {
+      "name": "Corrientes 800",
+      "operator": "WeWork",
+      "address": "Avenida Corrientes 800 Buenos Aires, Buenos Aires C1008",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/corrientes-800--buenos-aires",
+      "evidence": "The listed site in Torre Odeón offers a day pass for pay-as-you-go coworking with a desk-booking link, as well as monthly membership.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Ing. Enrique Butty 275",
+      "operator": "WeWork",
+      "address": "Ing. Enrique Butty 275 Capital Federal Buenos Aires, Cdad. Autónoma de Buenos Aires C1001AFA",
+      "services": "Day-pass coworking; meeting rooms; monthly coworking membership",
+      "source_url": "https://www.wework.com/buildings/ing-enrique-butty-275--buenos-aires",
+      "evidence": "The operator describes three flexible workspace floors in Torre Catalinas and lists pay-as-you-go coworking with a desk-booking link.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

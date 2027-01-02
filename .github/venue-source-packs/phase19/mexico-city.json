@@ -1,0 +1,29 @@
+{
+  "slug": "mexico-city",
+  "city": "Mexico City",
+  "venues": [
+    {
+      "name": "Reforma Latino",
+      "operator": "WeWork",
+      "address": "Av. Paseo de la Reforma 296 Juárez, Cuauhtemoc Ciudad de México, CDMX 6600 (as operator displays)",
+      "services": "Coworking membership; day pass; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/reforma-latino--mexico-city--DIF",
+      "evidence": "Official building page lists the address and pay-as-you-go coworking booked by the day.",
+      "price_status": "Day-pass price not confirmed",
+      "access_status": "Day pass listed; booking availability and day-pass access hours not verified"
+    },
+    {
+      "name": "Reforma 26",
+      "operator": "WeWork",
+      "address": "Paseo de la Reforma 26 Colonia Juárez, Delegación Cuauhtémoc Ciudad de México, CDMX 06600",
+      "services": "Coworking membership; day pass; private offices; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/reforma-26--mexico-city--DIF",
+      "evidence": "Building page identifies coworking areas and a daily pay-as-you-go workspace option.",
+      "price_status": "Day-pass price not confirmed",
+      "access_status": "Day pass listed; booking availability and day-pass access hours not verified"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Day-pass prices, actual desk availability, booking restrictions and holiday hours not verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

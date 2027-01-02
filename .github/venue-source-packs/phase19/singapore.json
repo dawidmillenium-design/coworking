@@ -1,0 +1,29 @@
+{
+  "slug": "singapore",
+  "city": "Singapore",
+  "venues": [
+    {
+      "name": "JustCo 18 Cross Street",
+      "operator": "JustCo",
+      "address": "18 Cross Street, #02-101, Singapore 048423",
+      "services": "Hot desk day pass, coworking, private offices, meeting rooms",
+      "source_url": "https://www.justcoglobal.com/en-sg/centre/justco-18-cross/",
+      "evidence": "The centre page describes its Chinatown workspace and single-day hot desk pass; operator's Singapore locations page confirms the unit and postcode.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Single-day pass listed; confirm availability"
+    },
+    {
+      "name": "JustCo Hong Leong Building",
+      "operator": "JustCo",
+      "address": "16 Raffles Quay, #09-01, Singapore 048581",
+      "services": "Hot desk day pass, monthly hot desk, private offices, meeting rooms",
+      "source_url": "https://www.justcoglobal.com/en-sg/centre/justco-hong-leong-building/",
+      "evidence": "The centre page lists the exact address and offers single-day coworking access as well as monthly plans.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; confirm availability"
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time desk availability, final price, visitor conditions, internet performance, quietness and accessibility are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "madrid",
+  "city": "Madrid",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Paseo de la Castellana, 43",
+      "operator": "WeWork",
+      "address": "Paseo de la Castellana, 43, Madrid 28046, Spain",
+      "services": "Day-pass coworking, flexible private offices, shared workspace",
+      "source_url": "https://www.wework.com/buildings/paseo-de-la-castellana-43--madrid",
+      "evidence": "The address page describes seven workspace floors and lists its day-pass product for individuals and small teams.",
+      "price_status": "Final day-pass rate and availability unverified.",
+      "access_status": "Day-pass bookings advertised; walk-in permission not confirmed."
+    },
+    {
+      "name": "Paseo de la Castellana, 77",
+      "operator": "WeWork",
+      "address": "Paseo de la Castellana 77, Madrid 28046, Spain",
+      "services": "Day-pass coworking, monthly coworking memberships, private offices",
+      "source_url": "https://www.wework.com/buildings/paseo-de-la-castellana-77--madrid",
+      "evidence": "The operator describes its AZCA location with coworking and office areas on eleven floors and offers a day booking product.",
+      "price_status": "Operator advertises day passes starting at €40/day before applicable taxes; final quote unverified.",
+      "access_status": "Online desk booking advertised; walk-in access and actual availability unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

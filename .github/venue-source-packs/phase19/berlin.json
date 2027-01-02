@@ -1,0 +1,29 @@
+{
+  "slug": "berlin",
+  "city": "Berlin",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Mindspace Friedrichstraße",
+      "operator": "Mindspace",
+      "address": "Friedrichstraße 68, 10117 Berlin, Germany",
+      "services": "Coworking, hot desks, private offices, meeting rooms",
+      "source_url": "https://www.mindspace.me/berlin/friedrichstrasse/",
+      "evidence": "The individual location page lists coworking and hot desks at its central Berlin flagship and identifies two outdoor terraces.",
+      "price_status": "Unknown; no location-specific final desk price verified.",
+      "access_status": "Coworking offered; casual visitor entry and desk availability unverified."
+    },
+    {
+      "name": "Mindspace Skalitzer",
+      "operator": "Mindspace",
+      "address": "Skalitzer Straße 104, 10997 Berlin, Germany",
+      "services": "Shared coworking, hot desks, private offices, meeting rooms",
+      "source_url": "https://www.mindspace.me/berlin/skalitzer/",
+      "evidence": "The operator lists shared workspaces and hot desks in its converted paper factory in Kreuzberg.",
+      "price_status": "Unknown; no location-specific final desk price verified.",
+      "access_status": "Coworking offered; casual visitor entry and desk availability unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, day-pass conditions, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

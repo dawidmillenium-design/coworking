@@ -1,0 +1,29 @@
+{
+  "slug": "barcelona",
+  "city": "Barcelona",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Glories",
+      "operator": "WeWork",
+      "address": "Carrer Tànger 86, Barcelona 08018, Spain",
+      "services": "Day-pass coworking, dedicated desks, monthly coworking membership, private offices",
+      "source_url": "https://www.wework.com/buildings/glories--barcelona",
+      "evidence": "The building page identifies coworking facilities across nine floors and includes day-pass and dedicated-desk options.",
+      "price_status": "Operator advertises day passes starting at €40/day before applicable taxes; final quote unverified.",
+      "access_status": "Online desk booking advertised; walk-in entry and capacity unverified."
+    },
+    {
+      "name": "Passeig de Gracia 17",
+      "operator": "WeWork",
+      "address": "Passeig de Gràcia, 17, Barcelona 08007, Spain",
+      "services": "Day-pass coworking, monthly coworking membership, meeting rooms, private offices",
+      "source_url": "https://www.wework.com/en-GB/buildings/passeig-de-gracia-17--barcelona",
+      "evidence": "The building page identifies the L'Eixample location, provides its precise street address and publishes a pay-per-day desk booking product.",
+      "price_status": "Operator advertises day passes starting at €40/day before applicable taxes; final quote unverified.",
+      "access_status": "Day-pass bookings advertised; walk-in entry and capacity unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "medellin",
+  "city": "Medellín",
+  "venues": [
+    {
+      "name": "Carrera 42 #5 Sur-145",
+      "operator": "WeWork",
+      "address": "Calle 7 Sur #42-145 Medellín, Antioquia 050022",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/carrera-42-5-sur-145--medellin",
+      "evidence": "The location page labels the building Carrera 42 #5 Sur-145 but provides Calle 7 Sur #42-145 as its address; it lists a daily pay-as-you-go coworking option and desk-booking link.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Km 5 Av. Las Palmas",
+      "operator": "WeWork",
+      "address": "Km 5 Av. Las Palmas Cra 28 # 17 - 452, Edificio Cortezza Medellín, Antioquia 050021",
+      "services": "Day-pass coworking; shared lounges; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/km-5-av-las-palmas--medellin",
+      "evidence": "The operator lists three floors on Avenida Las Palmas with lounges and conference rooms, plus a day pass for pay-as-you-go coworking.",
+      "price_status": "Current final quote unverified; check operator before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
