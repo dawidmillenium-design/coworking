@@ -1,0 +1,29 @@
+{
+  "slug": "new-delhi",
+  "city": "New Delhi",
+  "venues": [
+    {
+      "name": "WeWork Worldmark 6",
+      "operator": "WeWork India",
+      "address": "3rd floor, Bharti Worldmark 6, Near IGI Airport, Aerocity, Delhi 110037, India",
+      "services": "Day-pass desk, private offices, meeting rooms, pay-per-use workspace",
+      "source_url": "https://wework.co.in/delhi/aerocity/worldmark-6/",
+      "evidence": "The official profile gives the third-floor address in Aerocity and specifically lists its day-pass desk product.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; confirm booking, actual capacity and conditions."
+    },
+    {
+      "name": "WeWork Eldeco Centre",
+      "operator": "WeWork India",
+      "address": "Eldeco Centre, Block A, Shivalik Colony, Malviya Nagar, Delhi 110017, India",
+      "services": "Shared coworking, workspace access plans, private offices, meeting rooms",
+      "source_url": "https://wework.co.in/delhi/malviya-nagar/eldeco-centre/",
+      "evidence": "The location page gives its Malviya Nagar address and describes shared flexible workspaces alongside offices and meeting rooms.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Coworking listed; location-specific day-pass access not verified. Confirm the eligible access plan."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Actual current seating availability, final price, booking conditions, measured internet performance, quietness and accessibility remain unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

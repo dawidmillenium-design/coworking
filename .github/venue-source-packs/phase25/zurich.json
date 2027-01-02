@@ -1,0 +1,29 @@
+{
+  "slug": "zurich",
+  "city": "Zurich",
+  "checked_date": "2027-01-02",
+  "unknowns": "Current desk inventory, specific booking and payment terms, holiday hours and final payable totals remain unverified.",
+  "venues": [
+    {
+      "name": "Impact Hub Zürich Colab",
+      "operator": "Impact Hub Zürich",
+      "address": "Sihlquai 131, CH-8005 Zürich",
+      "services": "Coworking day pass; shared desks; coworking memberships; meeting and workshop rooms",
+      "source_url": "https://zurich.impacthub.ch/en/what-we-do/coworking-community/daypass/",
+      "evidence": "The operator's day-pass page explicitly says it is for open workspace at Colab on Sihlquai 131 with 08:30–17:30 access. The official Colab location page confirms the full postal address (https://zurich.impacthub.ch/en/about-us/locations/colab-auer-co/).",
+      "price_status": "Regular paid day-pass price not confirmed on the checked public page",
+      "access_status": "Day-pass access listed 08:30–17:30; confirm permitted dates and live availability; general building and member hours may differ"
+    },
+    {
+      "name": "Citizen Space Zurich",
+      "operator": "Citizen Space Zurich",
+      "address": "Heinrichstrasse 267A, 8005 Zürich",
+      "services": "Daily Ticket flex desk/flex area; fixed desk membership; meetings and workshops",
+      "source_url": "https://www.citizenspace.ch/en/tagesticket",
+      "evidence": "Operator's daily ticket page lists drop-in flex desk access, visitor opening hours, a CHF 29 day rate excluding VAT and the Heinrichstrasse address.",
+      "price_status": "CHF 29 per day excluding VAT, as published; check total",
+      "access_status": "Visitor hours Monday–Friday 09:00–18:00; QR-code entry after purchase is described; 24/7 is listed only for fixed-desk members; current capacity and holidays not verified"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

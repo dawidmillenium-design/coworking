@@ -1,0 +1,29 @@
+{
+  "slug": "austin",
+  "city": "Austin",
+  "venues": [
+    {
+      "name": "600 Congress Ave",
+      "operator": "WeWork",
+      "address": "600 Congress Ave Austin, TX 78701",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/600-congress-ave--austin--TX",
+      "evidence": "The operator describes shared lounges and meeting rooms at its downtown location and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$47/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "The Domain",
+      "operator": "WeWork",
+      "address": "11801 Domain Blvd 3rd Fl Austin, TX 78758",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/the-domain--austin--TX",
+      "evidence": "The operator describes workspace on the second and third floors of the building in North Austin and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at US$39/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

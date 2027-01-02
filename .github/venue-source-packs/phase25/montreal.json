@@ -1,0 +1,29 @@
+{
+  "slug": "montreal",
+  "city": "Montreal",
+  "venues": [
+    {
+      "name": "1010 Sainte-Catherine Ouest",
+      "operator": "WeWork",
+      "address": "1010 Rue Sainte-Catherine Ouest Suite 200 Montreal, QC H3B 5L1",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/1010-sainte-catherine-ouest--montreal--QC",
+      "evidence": "The operator describes workspace on several floors of a historic building with lounges and presentation rooms and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at C$54/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    },
+    {
+      "name": "Place Ville Marie",
+      "operator": "WeWork",
+      "address": "3 Place Ville Marie Suite 400 Montreal, QC H3B 2E3",
+      "services": "Day-pass coworking; monthly coworking membership; meeting rooms",
+      "source_url": "https://www.wework.com/buildings/place-ville-marie--montreal--QC",
+      "evidence": "The operator describes third- and fourth-floor workspaces and shared areas, and lists a day pass with a desk-booking link.",
+      "price_status": "Operator advertises day passes starting at C$54/day, plus applicable taxes; price, date-specific availability and final quote may vary. Recheck before booking.",
+      "access_status": "Day pass advertised; confirm availability and visitor entry."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Live desk availability, final total price, visitor requirements, Wi-Fi speed, accessibility and holiday hours not independently verified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "copenhagen",
+  "city": "Copenhagen",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Republikken",
+      "operator": "Republikken",
+      "address": "Vesterbrogade 26, 1620 Copenhagen V, Denmark",
+      "services": "Drop-in coworking day pass, work café, quiet areas",
+      "source_url": "https://republikken.net/day-pass/",
+      "evidence": "The operator's day-pass page identifies the exact street address and publishes a reception check-in procedure, time-based pass options and shared work facilities.",
+      "price_status": "Advertised 150 DKK for 0–4 hours and 250 DKK for 5–8 hours, VAT included. Final charge unverified.",
+      "access_status": "Operator explicitly states weekday drop-in without booking, 08:00–17:00 (July 09:00–16:00), with payment using MobilePay on departure; seat availability unverified."
+    },
+    {
+      "name": "Talent Garden Copenhagen",
+      "operator": "Talent Garden",
+      "address": "Danneskiold-Samsøes Allé 41, Copenhagen, Denmark",
+      "services": "Coworking memberships, private office space and event facilities",
+      "source_url": "https://talentgarden.com/en/coworking/copenhagen",
+      "evidence": "The campus page identifies this address and describes coworking and offices within four floors, with membership enquiries.",
+      "price_status": "Unknown; location-specific final desk price not verified.",
+      "access_status": "Membership options are advertised; casual single-day or walk-in access unconfirmed."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance, physical accessibility and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

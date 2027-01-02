@@ -1,0 +1,29 @@
+{
+  "slug": "colombo",
+  "city": "Colombo",
+  "venues": [
+    {
+      "name": "Hatch HQ, Colombo Fort",
+      "operator": "Hatch",
+      "address": "14, Sir Baron Jayathilaka Mawatha, Colombo 01, Sri Lanka",
+      "services": "Hot desks, dedicated desks, private offices, meeting rooms, events",
+      "source_url": "https://www.hatch.lk/locations/colombo",
+      "evidence": "The flagship location page lists the Fort address and describes hot desks available on a first-come, first-served basis alongside dedicated workspaces.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Hot desks listed; check availability and the applicable pass or membership with the operator."
+    },
+    {
+      "name": "Nest by HUB9",
+      "operator": "HUB9",
+      "address": "7 Turnour Rd, Colombo 8, Sri Lanka",
+      "services": "Hot desk day passes, dedicated desks, private offices, meeting rooms",
+      "source_url": "https://www.hub9.space/locations/nest",
+      "evidence": "The individual Nest location page supplies the Turnour Road address and explicitly advertises day passes and dedicated desks.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; confirm opening hours and availability; membership access hours are not necessarily day-pass hours."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Actual current seating availability, final price, booking conditions, measured internet performance, quietness and accessibility remain unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "helsinki",
+  "city": "Helsinki",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Wonderland Vallila",
+      "operator": "Wonderland Work",
+      "address": "Konepajankuja 1, 00510 Helsinki, Finland",
+      "services": "Open coworking, day passes, memberships, private offices, meeting rooms",
+      "source_url": "https://wonderlandwork.fi/en/helsinki-wonderland-vallila/",
+      "evidence": "The Vallila location page gives the precise address and describes shared work areas across two floors, with coworking membership and day-pass options.",
+      "price_status": "Location page and day-pass shop show different indicative amounts; check the final current price and tax treatment before buying.",
+      "access_status": "Day-pass and membership options are advertised; reception check-in applies, actual availability is unverified."
+    },
+    {
+      "name": "MOW Mothership",
+      "operator": "MOW",
+      "address": "Pieni Roobertinkatu 9, 00130 Helsinki, Finland",
+      "services": "Hot desk membership, day-pass workstation, private office and meeting rooms",
+      "source_url": "https://mow.fi/en/coworking-solutions/",
+      "evidence": "The operator identifies the Mothership address and offers individual workstations with separate monthly hot-desk and daily-pass options.",
+      "price_status": "Published day pass €30 including VAT; actual charge and availability not verified.",
+      "access_status": "Day-pass purchase on site is advertised; confirm reception and access arrangements before arrival."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance, physical accessibility and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

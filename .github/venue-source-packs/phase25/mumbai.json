@@ -1,0 +1,29 @@
+{
+  "slug": "mumbai",
+  "city": "Mumbai",
+  "venues": [
+    {
+      "name": "WeWork Enam Sambhav",
+      "operator": "WeWork India",
+      "address": "C-20, G Block, Bandra-Kurla Complex, Mumbai, Maharashtra 400051, India",
+      "services": "Day-pass desk, private offices, meeting rooms",
+      "source_url": "https://wework.co.in/mumbai/bkc/enam-sambhav/",
+      "evidence": "The centre page lists the BKC building address and offers desks booked by the day along with shared amenities and office space.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; confirm booking, actual capacity and conditions."
+    },
+    {
+      "name": "WeWork NESCO IT Park",
+      "operator": "WeWork India",
+      "address": "Building 4, North Wing, NESCO IT Park, Western Express Highway, Goregaon East, Mumbai, Maharashtra 400063, India",
+      "services": "Day-pass desk, private offices, meeting rooms",
+      "source_url": "https://wework.co.in/mumbai/goregaon/nesco-it-park/",
+      "evidence": "The operator specifies the building and wing in Goregaon East and offers a bookable daily desk and shared workspace.",
+      "price_status": "Reconfirm current quote",
+      "access_status": "Day pass listed; confirm booking, actual capacity and conditions."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Actual current seating availability, final price, booking conditions, measured internet performance, quietness and accessibility remain unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

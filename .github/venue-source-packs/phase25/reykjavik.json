@@ -1,0 +1,29 @@
+{
+  "slug": "reykjavik",
+  "city": "Reykjavik",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Laugavegur 13",
+      "operator": "atwork",
+      "address": "Laugavegur 13, 4th, 5th and 6th floors, Reykjavík, Iceland",
+      "services": "Monthly coworking, open work areas, private offices, meeting rooms and shared lounges",
+      "source_url": "https://atwork.is/en/locations/laugavegur-13",
+      "evidence": "The location page identifies three floors at the downtown street address and lists coworking as a separate product from offices and memberships.",
+      "price_status": "Published coworking rate 55,000 ISK/month per person, dependent on contract length; final quote unverified.",
+      "access_status": "Monthly coworking and tour booking advertised; short-term day-pass or walk-in entry not confirmed."
+    },
+    {
+      "name": "Laugavegur 27b",
+      "operator": "atwork",
+      "address": "Laugavegur 27b, Reykjavík, Iceland",
+      "services": "Monthly coworking, private offices, team rooms and meeting room",
+      "source_url": "https://atwork.is/en/locations/laugavegur-27",
+      "evidence": "The address page explicitly labels the building Laugavegur 27b and lists coworking, private offices and a meeting room, separate from the neighboring Dixon Lounge.",
+      "price_status": "Published coworking rate 55,000 ISK/month per person, dependent on contract length; final quote unverified.",
+      "access_status": "Monthly coworking and tour booking advertised; day-pass or walk-in entry unconfirmed."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance, physical accessibility and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

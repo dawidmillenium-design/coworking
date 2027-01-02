@@ -1,0 +1,29 @@
+{
+  "slug": "athens",
+  "city": "Athens",
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time desk availability, special opening arrangements and final checkout totals are not verified.",
+  "venues": [
+    {
+      "name": "Stone Soup Coworking",
+      "operator": "Stone Soup",
+      "address": "Charilaou Trikoupi 18, 5th Floor, Athens 106 79, Greece",
+      "services": "Coworking day pass; shared workstations; meeting rooms; private offices",
+      "source_url": "https://www.stonesoup.io/day-pass/",
+      "evidence": "Day-pass page identifies the Athens location, lists daily workstation access 09:30–19:00 and publishes a price of €17 plus VAT.",
+      "price_status": "€17 + VAT listed for a day pass; confirm final checkout total",
+      "access_status": "Day-pass hours published as 09:30–19:00; exact dates, holiday hours and live availability not confirmed"
+    },
+    {
+      "name": "Π55 (Pi55)",
+      "operator": "Π55",
+      "address": "55 Plataion Street, Athens 104 35, Greece",
+      "services": "Half-day, full-day and weekly coworking passes; dedicated desk membership; meeting rooms",
+      "source_url": "https://pi55.com/service/coworking/",
+      "evidence": "The operator advertises a €42 VAT-inclusive full-day coworking pass from 09:00 to 21:00, and its official contact page (https://pi55.com/contact/) identifies the 55 Plataion Street address and Monday–Friday business hours.",
+      "price_status": "€42 VAT-inclusive full-day coworking pass published; separate half-day option €25 VAT included",
+      "access_status": "Full-day pass 09:00–21:00; business hours Monday–Friday, weekends closed per contact page; live inventory and holiday exceptions unverified"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
