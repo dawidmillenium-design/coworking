@@ -1,0 +1,29 @@
+{
+  "slug": "phnom-penh",
+  "city": "Phnom Penh",
+  "venues": [
+    {
+      "name": "WORKSPACE 1",
+      "operator": "Factory Phnom Penh",
+      "address": "1159 National Road 2, Khan Mean Chey, Phnom Penh, Cambodia",
+      "services": "Flex desk, dedicated workspace, private offices, meeting rooms",
+      "source_url": "https://factoryphnompenh.com/workspace-1/",
+      "evidence": "The official venue page describes flex desk and dedicated workspace choices. Its contact page (https://factoryphnompenh.com/contact-us/) gives the Factory campus street address and district.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Flexible desk product listed; day-pass terms and actual availability not verified."
+    },
+    {
+      "name": "Mekong Space",
+      "operator": "Mekong Space",
+      "address": "Yellow Tower, Tonle Sap Road, Chroy Changvar, Phnom Penh, Cambodia",
+      "services": "Coworking desks, daily pass, private office",
+      "source_url": "https://www.mekong-space.com/",
+      "evidence": "The operator gives the building, road and neighborhood and lists shared coworking desks and a daily pass. The listing differentiates open-space and other desk options.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Daily pass listed for the fan-only open workspace; check hours, seating and product conditions."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time seat availability, final price, visitor conditions, measured internet performance, quietness and accessibility are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "kathmandu",
+  "city": "Kathmandu",
+  "venues": [
+    {
+      "name": "Wolf Offices – Dhumbarahi",
+      "operator": "Wolf Offices",
+      "address": "Dhumbarahi, Kathmandu, Nepal (operator lists neighborhood only)",
+      "services": "Day-pass hot desk, individual monthly plans, separately bookable meeting rooms",
+      "source_url": "https://wolfoffices.com/day-pass-kathmandu/",
+      "evidence": "The day-pass location page identifies Dhumbarahi and describes its daily hot desk service, explicitly saying advance booking is not required.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Operator lists walk-in day pass; verify current conditions and capacity."
+    },
+    {
+      "name": "Engineer in Residence",
+      "operator": "Engineer in Residence",
+      "address": "Bandhudatta Temple, Balkhu, Kathmandu 44600, Nepal",
+      "services": "Dedicated desk coworking, day passes, memberships",
+      "source_url": "https://www.engineerinresidence.net/",
+      "evidence": "The operator lists its address in Balkhu, describes dedicated desks rather than shared hot desks, and explains its day-pass product.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Day-pass product listed; booking and current availability should be confirmed."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time seat availability, final price, visitor conditions, measured internet performance, quietness and accessibility are unverified. Wolf Offices' published address lacks a street number; confirm precise navigation with the operator.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

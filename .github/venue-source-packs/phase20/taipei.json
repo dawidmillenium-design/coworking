@@ -1,0 +1,29 @@
+{
+  "slug": "taipei",
+  "city": "Taipei",
+  "venues": [
+    {
+      "name": "JustCo Dian Shih",
+      "operator": "JustCo",
+      "address": "Levels 13–20, No. 206, Sec. 1, Keelung Rd., Xinyi Dist., Taipei City 110058, Taiwan",
+      "services": "Monthly hot desk, daily hot desk, private offices, meeting rooms",
+      "source_url": "https://www.justcoglobal.com/en-tw/centre/justco-dian-shih/",
+      "evidence": "The operator's location page places the centre near Taipei City Hall and lists daily and monthly hot desk choices.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Daily hot desk product listed; confirm availability and entry conditions."
+    },
+    {
+      "name": "JustCo Hung Tai Financial Plaza",
+      "operator": "JustCo",
+      "address": "Levels 9–10, No. 156, Sec. 3, Minsheng E. Rd., Songshan Dist., Taipei City 105402, Taiwan",
+      "services": "Monthly hot desk, day-pass hot desk, monthly dedicated desk",
+      "source_url": "https://www.justcoglobal.com/en-tw/centre/justco-hung-tai-financial-plaza/",
+      "evidence": "The centre page supplies both floors and street address and specifically lists a flexible day pass alongside monthly plans.",
+      "price_status": "No price verified; request a current quote",
+      "access_status": "Day-pass product listed; check booking and availability."
+    }
+  ],
+  "checked_date": "2027-01-02",
+  "unknowns": "Real-time seat availability, final price, visitor conditions, measured internet performance, quietness and accessibility are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "london",
+  "city": "London",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "10 York Road",
+      "operator": "WeWork",
+      "address": "10 York Rd, London SE1 7ND, England, United Kingdom",
+      "services": "Day-pass coworking, dedicated desks, monthly coworking membership, private offices, meeting rooms",
+      "source_url": "https://www.wework.com/en-GB/buildings/10-york-rd--london",
+      "evidence": "The location page identifies a seventeen-floor workspace opposite Waterloo Station and directly lists daily coworking and dedicated desk products.",
+      "price_status": "Advertised day pass from £70/day plus applicable taxes; actual quote unverified.",
+      "access_status": "Online desk booking advertised; walk-in access and actual seat availability unverified."
+    },
+    {
+      "name": "77 Leadenhall Street",
+      "operator": "WeWork",
+      "address": "77 Leadenhall Street, London EC3A 3DE, England, United Kingdom",
+      "services": "Day-pass coworking, monthly coworking membership, private offices, meeting rooms",
+      "source_url": "https://www.wework.com/buildings/77-leadenhall-street--london",
+      "evidence": "The operator identifies seven workspace floors at the Square Mile address and explicitly lists a per-day coworking booking product.",
+      "price_status": "Advertised day pass from £45/day plus applicable taxes; actual quote unverified.",
+      "access_status": "Online desk booking advertised; walk-in entry and capacity unverified."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

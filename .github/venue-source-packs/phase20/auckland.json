@@ -1,0 +1,29 @@
+{
+  "slug": "auckland",
+  "city": "Auckland",
+  "checked_date": "2027-01-02",
+  "unknowns": "Current desk inventory, access hours, availability on weekends or public holidays, and final GST-inclusive total are not verified.",
+  "venues": [
+    {
+      "name": "Britomart - Customs Street",
+      "operator": "FootPrint",
+      "address": "Floor 2/23 Customs Street East, CBD, Auckland 1010, New Zealand",
+      "services": "Coworking; daily desk pass; dedicated desks; private offices; meeting rooms",
+      "source_url": "https://footprint.org.nz/locations/britomart/",
+      "evidence": "Operator location page gives the floor and street address and separately lists coworking from NZ$35 and a daily desk pass from NZ$45 per person per day excluding GST.",
+      "price_status": "Daily desk pass advertised from NZ$45 + GST per person/day; separate coworking rate from NZ$35 + GST/person/day; check plan terms",
+      "access_status": "Daily desk pass offered; access hours and live availability not confirmed"
+    },
+    {
+      "name": "Viaduct - Market Place",
+      "operator": "FootPrint",
+      "address": "41 Market Place, Auckland CBD, Auckland 1010, New Zealand",
+      "services": "Coworking desks; daily desk pass; dedicated desks; private offices; meeting and seminar rooms",
+      "source_url": "https://footprint.org.nz/locations/viaduct/",
+      "evidence": "The operator names the Market Place site, provides the street address and lists a separate daily desk pass from NZ$45 per person/day excluding GST.",
+      "price_status": "Daily desk pass advertised from NZ$45 + GST per person/day; separate coworking rate from NZ$35 + GST/person/day; check plan terms",
+      "access_status": "Daily desk pass offered; access hours and live availability not confirmed"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "rome",
+  "city": "Rome",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "Talent Garden Ostiense",
+      "operator": "Talent Garden",
+      "address": "Via Ostiense 92, Roma, Italy",
+      "services": "Coworking memberships, work areas, event spaces",
+      "source_url": "https://talentgarden.com/en/coworking/roma-ostiense",
+      "evidence": "The campus page identifies the street address and specifically describes coworking membership options and workspace for freelancers, startups and other members.",
+      "price_status": "Unknown; no current location-specific rate confirmed.",
+      "access_status": "Membership options offered; the operator invites prospective members to request information. Casual entry and day-pass availability not confirmed."
+    },
+    {
+      "name": "Impact Hub Rome",
+      "operator": "Impact Hub",
+      "address": "Via Palermo 41, 00184 Rome, Italy",
+      "services": "Shared coworking desks, team workspace arrangements",
+      "source_url": "https://rome.impacthub.net/coworking/?lang=en",
+      "evidence": "The coworking page gives its Rome address, describes shared desks, and expressly says the coworking space is reservation-only.",
+      "price_status": "Operator offers personalized quotes for teams; actual desk rates unverified.",
+      "access_status": "Reservation required according to the operator; no walk-in or actual booking availability confirmed."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

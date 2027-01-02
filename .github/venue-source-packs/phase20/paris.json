@@ -1,0 +1,29 @@
+{
+  "slug": "paris",
+  "city": "Paris",
+  "checked_date": "2027-01-02",
+  "venues": [
+    {
+      "name": "198 Avenue De France",
+      "operator": "WeWork",
+      "address": "198 Avenue de France, 75013 Paris, France",
+      "services": "Day-pass coworking, monthly coworking membership, private offices, meeting rooms",
+      "source_url": "https://www.wework.com/buildings/198-avenue-de-france--paris",
+      "evidence": "The location page identifies a Paris Rive Gauche coworking facility and directly advertises daily desk booking.",
+      "price_status": "Advertised day pass from €40/day plus applicable taxes; actual quote unverified.",
+      "access_status": "Online desk booking advertised; walk-in entry and capacity unverified."
+    },
+    {
+      "name": "92 Av. des Champs-Élysées",
+      "operator": "WeWork",
+      "address": "92 avenue des Champs-Élysées, 75008 Paris, France",
+      "services": "Dedicated desks, shared workspace and private offices",
+      "source_url": "https://www.wework.com/buildings/92-av-des-champs-elysees--paris",
+      "evidence": "The location page describes open coworking areas across four floors and specifically lists a dedicated desk within a shared office.",
+      "price_status": "Unknown; no location-specific dedicated desk rate verified.",
+      "access_status": "Dedicated desk listed; day-pass or walk-in access not confirmed."
+    }
+  ],
+  "unknowns": "Current seat availability, final charges, visitor eligibility, internet performance and first-hand experience are unverified.",
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}

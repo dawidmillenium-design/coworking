@@ -1,0 +1,29 @@
+{
+  "slug": "nairobi",
+  "city": "Nairobi",
+  "checked_date": "2027-01-02",
+  "unknowns": "Specific desk inventory, holiday hours, taxes, final checkout totals and entry requirements not independently verified.",
+  "venues": [
+    {
+      "name": "Diba Studios",
+      "operator": "Diba Studios",
+      "address": "Diba Studios Building, Baba Dogo Rd, Thika Rd Area, Nairobi, Kenya",
+      "services": "Coworking day pass; shared workspaces; private offices; meeting and event space",
+      "source_url": "https://dibastudio.co.ke/day-pass/",
+      "evidence": "Official single-site day-pass page describes one-day access and shared workspace amenities and lists the Baba Dogo Road address in its location section.",
+      "price_status": "Current daily fee not displayed on the checked page",
+      "access_status": "Single-day workspace access offered; actual hours, eligibility and availability not confirmed"
+    },
+    {
+      "name": "Workable Waiyaki Way",
+      "operator": "Workable",
+      "address": "Sanlam | Allianz Tower, Waiyaki Way, Nairobi",
+      "services": "Day pass; hot desk; dedicated desk; private office; meeting rooms",
+      "source_url": "https://workable.space/workspaces/locations/waiyaki-way",
+      "evidence": "The named location page identifies shared workspace across four floors and links a day pass and hot desk product; its footer lists Monday–Friday business hours 07:30–17:30.",
+      "price_status": "Location-specific day-pass rate not confirmed on this location page",
+      "access_status": "Location lists Monday–Friday 07:30–17:30; day pass offered; actual inventory and holiday arrangements not verified"
+    }
+  ],
+  "verification_scope": "Official operator publications checked on date; not an onsite visit, booking confirmation, live availability guarantee or endorsement."
+}
